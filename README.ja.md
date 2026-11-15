@@ -12,7 +12,7 @@ Peeka は、開発者向けのファイルプレビューを Finder に追加す
 
 **Peeka 0.1.9 は審査を通過し、Mac App Store で公開されています。** App Store からアップデートすると、新しいプレビューを利用できます。
 
-**TestFlight ベータ版 0.1.8 は審査を通過しました**。メンテナーが **2026-10-29** に確認しています。[TestFlight に参加](https://testflight.apple.com/join/5jM8yxDB)。
+**Peeka 0.2.0 は TestFlight の審査を通過し、ベータ版を利用できるようになりました。** [TestFlight に参加](https://testflight.apple.com/join/5jM8yxDB)。
 
 ## 主な機能
 

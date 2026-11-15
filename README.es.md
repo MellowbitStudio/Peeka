@@ -12,7 +12,7 @@ Requiere **macOS 14 o posterior**; la representación gráfica de Mermaid requie
 
 **Peeka 0.1.9 ha superado la revisión y está disponible en el Mac App Store.** Actualiza desde el App Store para usar las nuevas vistas previas.
 
-**La beta 0.1.8 de TestFlight ha sido aprobada**, según confirmó el mantenedor el **2026-10-29**. [Unirse a TestFlight](https://testflight.apple.com/join/5jM8yxDB).
+**Peeka 0.2.0 ha superado la revisión de TestFlight y ya está disponible en versión beta.** [Unirse a TestFlight](https://testflight.apple.com/join/5jM8yxDB).
 
 ## Funciones
 

@@ -12,7 +12,7 @@ Erfordert **macOS 14 oder neuer**; die Darstellung von Mermaid-Diagrammen erford
 
 **Peeka 0.1.9 hat die Prüfung bestanden und ist im Mac App Store verfügbar.** Aktualisiere die App im App Store, um die neuen Vorschauen zu nutzen.
 
-**TestFlight-Beta 0.1.8 hat die Prüfung bestanden**, vom Maintainer am **2026-10-29** bestätigt. [An TestFlight teilnehmen](https://testflight.apple.com/join/5jM8yxDB).
+**Peeka 0.2.0 hat die TestFlight-Prüfung bestanden und ist jetzt als Beta verfügbar.** [An TestFlight teilnehmen](https://testflight.apple.com/join/5jM8yxDB).
 
 ## Funktionen
 

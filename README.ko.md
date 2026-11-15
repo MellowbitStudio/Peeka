@@ -12,7 +12,7 @@ Peeka는 Finder에 개발자를 위한 파일 미리보기를 더하는 네이�
 
 **Peeka 0.1.9가 심사를 통과하여 Mac App Store에 정식 출시되었습니다.** App Store에서 업데이트하면 새로운 미리보기를 사용할 수 있습니다.
 
-**TestFlight 베타 0.1.8이 심사를 통과했습니다**. 관리자가 **2026-10-29**에 확인했습니다. [TestFlight 참여](https://testflight.apple.com/join/5jM8yxDB).
+**Peeka 0.2.0이 TestFlight 심사를 통과했으며, 이제 베타 테스트에 참여할 수 있습니다.** [TestFlight 참여](https://testflight.apple.com/join/5jM8yxDB).
 
 ## 주요 기능
 

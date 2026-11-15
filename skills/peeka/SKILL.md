@@ -20,7 +20,8 @@ Read only the reference needed for the request. These files are bundled with thi
 | Download from the App Store, first launch, preview a file, enable or disable a format or Peeka's extension | [Installation and preview controls](references/install-and-controls.md) |
 | Explain features, check a file format, use Mermaid or Logcat previews, compare Free and Pro, purchase or restore Pro | [Features, formats, and plans](references/features-and-plans.md) |
 | Source languages, templates, build files, lockfiles, suffix conflicts, or filename recognition | [Source and configuration coverage](references/source-coverage.md) |
-| TestFlight 0.1.8 approval record | [TestFlight 0.1.8](references/testflight-0.1.8.md) |
+| Join the Peeka 0.2.0 beta | [TestFlight 0.2.0](references/testflight-0.2.0.md) |
+| Historical TestFlight 0.1.8 approval record | [TestFlight 0.1.8 archive](references/testflight-0.1.8.md) |
 | Historical TestFlight 0.1.6 changes or testing focus | [TestFlight 0.1.6 archive](references/testflight-0.1.6.md) |
 | Missing or incorrect preview, extension problems, routing conflicts, limited output, purchase problems, support report | [Troubleshooting](references/troubleshooting.md) |
 | Detect preview providers or type conflicts, run diagnostics, repair/recover extension settings, research unsupported formats, prepare a GitHub issue | [Preview Doctor](references/preview-doctor.md) and its bundled Python 3.9+ helper |
@@ -58,7 +59,7 @@ Match the user's actual task to the Free / Pro matrix and the [payment decision 
 
 Answer “Do I need to pay?” with a concrete conclusion for the requested task: “Free is enough for X; Pro is only needed if you also want Y.” If the task is unclear, explain the relevant alternatives and ask which result they need. Do not steer users toward payment merely to try to fix an unexplained failure.
 
-Peeka app **0.1.9** is available on the Mac App Store. The separately installed skill **0.1.9** includes Preview Doctor. For the earlier TestFlight approval, see the [0.1.8 record](references/testflight-0.1.8.md).
+Peeka app **0.1.9** is available on the Mac App Store. The separately installed skill **0.1.9** includes Preview Doctor. Peeka **0.2.0** has passed review and is available for beta testing. See [TestFlight 0.2.0](references/testflight-0.2.0.md).
 
 ## Official links
 

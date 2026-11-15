@@ -12,7 +12,7 @@ Peeka 是原生 macOS App，為 Finder 帶來適合開發者的檔案預覽。�
 
 **Peeka 0.1.9 已通過審查並在 Mac App Store 正式上架。** 可透過 App Store 更新，使用新增的預覽功能。
 
-**TestFlight 測試版 0.1.8 已通過審核**，由維護者於 **2026-10-29** 確認。[加入 TestFlight](https://testflight.apple.com/join/5jM8yxDB)。
+**Peeka 0.2.0 已通過 TestFlight 審核，現已開放測試。** [加入 TestFlight](https://testflight.apple.com/join/5jM8yxDB)。
 
 ## 主要功能
 

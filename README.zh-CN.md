@@ -12,7 +12,7 @@ Peeka 是一款原生 macOS 应用，为「访达」带来更适合开发者的�
 
 **Peeka 0.1.9 已通过审核并在 Mac App Store 正式上线。** 可通过 App Store 更新，体验新增的预览功能。
 
-**TestFlight 测试版 0.1.8 已通过审核**，由维护者于 **2026-10-29** 确认。[加入 TestFlight](https://testflight.apple.com/join/5jM8yxDB)。
+**Peeka 0.2.0 已通过 TestFlight 审核，现已开放测试。** [加入 TestFlight](https://testflight.apple.com/join/5jM8yxDB)。
 
 ## 主要功能
 

@@ -2,7 +2,7 @@
 
 This folder publishes the **`peeka`** agent skill, version **0.1.9**, for installing, configuring, and troubleshooting Peeka on macOS. **Peeka app 0.1.9 is available on the Mac App Store**, as confirmed by the maintainer on **2026-11-08**.
 
-The [0.1.9 feature matrix](peeka/references/features-and-plans.md) covers Xcode and Swift Package previews, the Android AAR overview, Apple Archive and ZIP-based `.skill` listings, and the Free / Pro boundaries. The [TestFlight 0.1.8 record](peeka/references/testflight-0.1.8.md) documents the earlier Beta approval.
+The [0.1.9 feature matrix](peeka/references/features-and-plans.md) covers Xcode and Swift Package previews, the Android AAR overview, Apple Archive and ZIP-based `.skill` listings, and the Free / Pro boundaries. Peeka 0.2.0 has passed review and is available for beta testing. See the [TestFlight 0.2.0 reference](peeka/references/testflight-0.2.0.md) for the invitation.
 
 The skill uses the portable `SKILL.md` format with bundled references. Codex, Claude Code, and other agents supported by the [Skills CLI](https://github.com/vercel-labs/skills) can install it. It provides instructions, product knowledge, and the bundled Python Preview Doctor; performing desktop actions requires the agent's own local tools. The Peeka app requires **macOS 14 or later**.
 
@@ -92,6 +92,7 @@ skills/
         ├── source-coverage.md
         ├── testflight-0.1.6.md
         ├── testflight-0.1.8.md
+        ├── testflight-0.2.0.md
         ├── troubleshooting.md
         ├── preview-doctor.md
         └── format-catalog.json
