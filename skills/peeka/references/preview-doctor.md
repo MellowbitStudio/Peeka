@@ -1,6 +1,6 @@
 # Preview Doctor
 
-The bundled **skill 0.1.9** adds local diagnosis for macOS 14+. The helper ships with the separately installed agent skill. Use it for wrong, generic, empty, or missing Finder previews. Responses and UI guidance follow the user's language.
+The bundled helper provides local diagnosis for macOS 14+. The helper ships with the separately installed agent skill. Use it for wrong, generic, empty, or missing Finder previews. Responses and UI guidance follow the user's language.
 
 ## Run the helper
 
@@ -25,7 +25,7 @@ Exit 1 means invalid input, refused/failed mutation, or a command-level error. D
 
 ## Interpret the report
 
-- `format`: documented support, match evidence, tier, minimum macOS, format switch, optional Pro details. The helper checks the SQLite signature on local readable regular files, including extensionless files. Ambiguous archive candidates can report `needs_content_verification` without a switch. The [machine catalog](format-catalog.json) follows the 0.1.9 release. Verify the installed version and its visible controls.
+- `format`: documented support, match evidence, tier, minimum macOS, format switch, optional Pro details. The helper checks the SQLite signature on local readable regular files, including extensionless files. Ambiguous archives, `.ts` / `.mts` and `.mp4` can report `needs_content_verification` without a switch. The [machine catalog](format-catalog.json) follows Peeka 0.2.1. The helper does not inspect codecs, diagnose Media Extension registration or change Media Extension settings. Verify the installed version and its visible controls.
 - `type` / `type_declarers`: actual resource UTI, Spotlight fallback, and imported/exported app declarations. A declaration explains a suffix collision without proving preview ownership. The scan covers top-level standard application directories and parents of registered extensions, not every app on disk.
 - `candidates`: modern extensions and legacy generators declaring an exact or conforming type. Eligibility is not proof of selection; inspect recorded election/superseded state.
 - `peeka_copies` / `selected_peeka`: registered paths and versions. If several valid copies exist, choose the intended app with `--peeka-app '/exact/path/Peeka.app'`. Elections affect **every copy of the same identifier**, not just that path.

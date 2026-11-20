@@ -1,6 +1,6 @@
 # Installation and preview controls
 
-Peeka **0.1.9** is available on the Mac App Store. Update older installations through the App Store and match guidance to the installed version and UI.
+Peeka **0.2.1** is available on the Mac App Store. Update older installations through the App Store and match guidance to the installed version and UI.
 
 ## Install from the Mac App Store
 
@@ -33,6 +33,8 @@ open -R '/absolute/path/to/file.json'
 
 Replace the sample path with the actual path and quote it correctly. Revealing the file only selects it in Finder; press Space afterward. Opening Peeka or double-clicking the file is a different action from invoking Finder Quick Look.
 
+For compatible local videos and the separately enabled HEVC (hev1) decoder, see [media previews](media-preview.md).
+
 ## Enable or disable one format
 
 Use this for requests such as “turn off Markdown previews” or “enable Python previews.”
@@ -42,13 +44,13 @@ Use this for requests such as “turn off Markdown previews” or “enable Pyth
 3. Close any open Quick Look window and reopen the file in Finder.
 4. Verify the resulting behavior. An enabled Pro format still requires Pro. An enabled format also requires the system extension to be enabled.
 
-Source-code languages can be switched independently; aliases in the same row share a switch. `.log` / `.out` / `.trace` share Logs; JSONL / NDJSON uses its own switch even for recognized logs. TAR.GZ / TGZ and standalone GZ have separate switches. Markdown controls its own Mermaid fences, while Mermaid controls standalone `.mmd` / `.mermaid`; the latter row is hidden before macOS 14.4.
+Peeka 0.2.1 also offers **Enable All** and **Disable All** at the format-group level. Source-code languages can be switched independently; aliases in the same row share a switch. `.log` / `.out` / `.trace` share Logs; JSONL / NDJSON uses its own switch even for recognized logs. TAR.GZ / TGZ and standalone GZ have separate switches. Markdown controls its own Mermaid fences, while Mermaid controls standalone `.mmd` / `.mermaid`; the latter row is hidden before macOS 14.4.
 
 When purchase/restore newly grants Pro, the app enables Pro-format previews automatically and preserves disabled free formats. Refreshing an existing entitlement or restoring an already-unlocked purchase preserves later switch choices. Check the target row rather than assuming a restore will re-enable it.
 
 Switching a format off stops Peeka's handling for that format. Finder may show a macOS preview, a preview from another extension, or a generic file display. Do not promise that Finder will show no preview at all.
 
-Peeka 0.1.9 ships the Quick Look preview extension. Finder thumbnails are deferred. Icons inside Quick Look previews remain available.
+Peeka ships the Quick Look preview extension. Finder thumbnails are deferred. Icons inside Quick Look previews remain available.
 
 ## Enable or disable Peeka's Quick Look extension
 
@@ -61,7 +63,7 @@ Start with Peeka's setup guidance. In System Settings, locate **Quick Look / 快
 | macOS Sonoma 14 | **System Settings → Privacy & Security → Extensions → Quick Look** / **系统设置 → 隐私与安全性 → 扩展 → 快速查看** |
 | Newer macOS UI | **System Settings → General → Login Items & Extensions → Quick Look** / **系统设置 → 通用 → 登录项与扩展 → 快速查看**; open the category's information button if shown |
 
-Inspect the current UI or search System Settings for **Quick Look** or **Extensions** when the path differs. Match Peeka's visible entries rather than guessing extension names. For 0.1.9, use the Peeka preview entry.
+Inspect the current UI or search System Settings for **Quick Look** or **Extensions** when the path differs. Match Peeka's visible entries rather than guessing extension names. Select the Peeka Quick Look preview entry.
 
 Close and reopen Finder Quick Look afterward. This controls Peeka's extension, while the format switches control individual supported formats. macOS Quick Look can continue using its own or other providers when Peeka is disabled.
 
@@ -73,6 +75,6 @@ Report the app installation state, relevant format switch, relevant extension st
 
 ## Sources
 
-See the [0.1.9 feature matrix](features-and-plans.md#free-and-pro-format-matrix) for the supported formats and tier boundaries.
+See the [feature matrix](features-and-plans.md#free-and-pro-format-matrix) for the supported formats and tier boundaries.
 
 System Settings paths: Apple's [Sonoma Extensions settings](https://support.apple.com/guide/mac-help/change-extensions-settings-mchl8baf92fe/14.0/mac/14.0) and [Login Items & Extensions settings](https://support.apple.com/guide/mac-help/change-login-items-extensions-settings-mtusr003/mac). Check the version selector and installed UI for version-specific labels.

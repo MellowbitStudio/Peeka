@@ -10,13 +10,13 @@ Peeka 是一款原生 macOS 应用，为「访达」带来更适合开发者的�
 
 需要 **macOS 14 或更高版本**；Mermaid 图形另需 **macOS 14.4+** 和 Pro。支持**英语、简体中文、繁体中文、日语、韩语、德语、法语和西班牙语**。
 
-**Peeka 0.1.9 已通过审核并在 Mac App Store 正式上线。** 可通过 App Store 更新，体验新增的预览功能。
+**Peeka 0.2.1 已在 Mac App Store 上架。**
 
-**Peeka 0.2.0 已通过 TestFlight 审核，现已开放测试。** [加入 TestFlight](https://testflight.apple.com/join/5jM8yxDB)。
+**Peeka 0.2.0 是最近一次通过 TestFlight 审核的版本。** [加入 TestFlight](https://testflight.apple.com/join/5jM8yxDB)。
 
 ## 主要功能
 
-以下是 0.1.9 正式版的功能。相较于 0.1.7 的变化见 [0.1.9 更新内容](#019-更新内容)。
+以下是 0.2.1 正式版的功能。相较于 0.1.9 的变化见 [0.2.1 更新内容](#021-更新内容)。
 
 - **应用软件包：** 查看 Android 与 Apple 软件包中可用的图标、名称、标识符、版本、系统要求和架构。
 - **源码：** 常见开发语言支持语法高亮、行号、原生文本选择与复制。可在 Peeka 中按语言独立开启或关闭预览。
@@ -39,6 +39,7 @@ Peeka 是一款原生 macOS 应用，为「访达」带来更适合开发者的�
 | Xcode / Swift Package | 基础概要与独立文本文件的 Source 原文 | 可取得的构建设置声明、依赖详情和 Scheme 参数 |
 | 源码 | 205 个离线词法配置，涵盖编程语言、模板、着色器、构建脚本与配置；SQL、Diff / Patch、Protobuf、GraphQL | — |
 | 文档与配置 | Markdown、JSON / JSONL / NDJSON、XML、YAML、TOML、INI、properties、EditorConfig、plist 及相关 Apple 配置、CSV / TSV、TXT / TEXT 普通原文；dotenv 仅显示键名 | — |
+| 媒体 | macOS 15 及以上可在系统设置启用免费的 MP4 HEVC (hev1) 补充解码 | 播放兼容的本地 MKV、WebM、AVI 等视频 |
 | Mermaid | Markdown 中 Mermaid 围栏高亮源码 | 独立 `.mmd` / `.mermaid` 与 Markdown 内图形（macOS 14.4+） |
 | 日志与报告 | `.log` / `.out` / `.trace`、`.crash`、`.ips` 及已识别 JSONL / NDJSON 日志的高亮原文 | 有界概要与结构化详情，含 Android Logcat / Android Studio 版式 |
 | 数据库 | SQLite 概要与表结构（`.sqlite`、`.sqlite3`、`.db`、`.db3`、`.s3db`、`.sdb`） | 只读记录分页与 BLOB 前缀预览 |
@@ -46,16 +47,14 @@ Peeka 是一款原生 macOS 应用，为「访达」带来更适合开发者的�
 
 实际预览取决于文件内容以及 macOS 是否选择 Peeka 扩展。TypeScript 的 `.ts` / `.mts`、dotenv、AAR、TXT / TEXT、IPS 及部分 plist / CSV 存在已知预览器或分发限制。YAML 与 TOML 的结构视图支持有界语法子集。TXT / TEXT 只显示普通原文，不自动识别日志或文档类型。
 
-## 0.1.9 更新内容
+## 0.2.1 更新内容
 
-- 新增 Xcode 工程、Workspace、Scheme、xcconfig 与 Swift Package 概要。基础概要及独立文件 Source 免费。Pro 提供声明与依赖详情。
-- Apple 应用包新增构建信息。Pro 增加组件、链接依赖与隐私声明摘要。
-- 新增 Apple Archive 目录及 `.skill` ZIP 容器预览。Android AAR 复用 APK 风格概要，显示可取得的 SDK 与资源统计。
-- 新增本地化离线帮助与忽略规则专用高亮。
-- 优化原生表格、归档详情、目录展开动画、SQLite 选中效果与 Markdown 排版。
-- 更新离线 Mermaid 引擎，改进 `.mmd` 识别与缩放百分比反馈。图形需要 Pro 和 macOS 14.4+。
-- 改善有界解析、取消及损坏或不完整预览的恢复。
-- 本版暂缓 Finder 文件缩略图。Quick Look 内容预览及窗口图标继续保留。
+- Peeka Pro 新增兼容的本地 MKV、WebM、AVI 等视频预览，支持播放、进度、音量和静音。空格窗口会自动播放，访达列预览停在首帧。
+- macOS 15 或更高版本新增免费 MP4 HEVC (hev1) 补充解码。请在系统设置的「媒体扩展」中启用 Peeka HEVC (hev1)。
+- 格式列表支持按组启用或停用。媒体页列出各封装的编码示例，内置帮助说明启用方式和兼容性。
+- Mermaid 图表在适配窗口时居中。TypeScript 的 .ts 和 .mts 源码着色继续免费。
+
+[正式版更新说明](https://mellowbit.studio/zh-cn/peeka/release-notes/)
 
 ## 开始使用
 
@@ -86,7 +85,7 @@ Peeka 为常用格式提供免费预览。**Peeka Pro** 是可选的**一次性�
 
 ## AI Agent Skill
 
-公开的 [`peeka` skill](skills/peeka/SKILL.md) 版本为 **0.1.9**，可供 Codex、Claude Code 等兼容的 AI Agent 使用，涵盖 App Store 下载安装、支持格式、免费与 Pro 功能、预览开关和问题排查。
+公开的 [`peeka` skill](skills/peeka/SKILL.md) 版本为 **0.2.1**，可供 Codex、Claude Code 等兼容的 AI Agent 使用，涵盖 App Store 下载安装、支持格式、免费与 Pro 功能、预览开关和问题排查。
 
 Skill 发布到本仓库的默认分支后，可执行以下命令安装：
 

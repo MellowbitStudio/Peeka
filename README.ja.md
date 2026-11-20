@@ -10,13 +10,13 @@ Peeka は、開発者向けのファイルプレビューを Finder に追加す
 
 **macOS 14 以降**が必要です。Mermaid の図の描画には **macOS 14.4 以降**と Pro が必要です。**英語、簡体字中国語、繁体字中国語、日本語、韓国語、ドイツ語、フランス語、スペイン語**に対応しています。
 
-**Peeka 0.1.9 は審査を通過し、Mac App Store で公開されています。** App Store からアップデートすると、新しいプレビューを利用できます。
+**Peeka 0.2.1 を Mac App Store で公開しました。**
 
-**Peeka 0.2.0 は TestFlight の審査を通過し、ベータ版を利用できるようになりました。** [TestFlight に参加](https://testflight.apple.com/join/5jM8yxDB)。
+**Peeka 0.2.0 は TestFlight の審査を通過した最新バージョンです。** [TestFlight に参加](https://testflight.apple.com/join/5jM8yxDB)。
 
 ## 主な機能
 
-以下は正式版 0.1.9 の機能です。0.1.7 からの変更は [0.1.9 の新機能](#019-の新機能)をご覧ください。
+以下は正式版 0.2.1 の機能です。0.1.9 からの変更は [0.2.1 の新機能](#021-の新機能)をご覧ください。
 
 - **アプリパッケージ：** Android と Apple のパッケージ内にあるアイコン、名前、識別子、バージョン、システム要件、アーキテクチャを表示します。
 - **ソースコード：** 一般的な開発言語の構文強調表示、行番号、ネイティブのテキスト選択とコピーに対応。言語ごとにプレビューを切り替えられます。
@@ -39,6 +39,7 @@ Peeka は、開発者向けのファイルプレビューを Finder に追加す
 | Xcode / Swift Package | 基本概要と独立したテキストファイルの Source | 取得可能なビルド設定の宣言、依存関係の詳細、Scheme のパラメータ |
 | ソースコード | 言語、テンプレート、シェーダー、ビルドスクリプト、設定を扱う 205 個のオフライン字句プロファイル；SQL、Diff / Patch、Protobuf、GraphQL | — |
 | 文書と設定 | Markdown、JSON / JSONL / NDJSON、XML、YAML、TOML、INI、properties、EditorConfig、plist と関連する Apple 設定、CSV / TSV、TXT / TEXT のプレーンテキスト。dotenv はキー名のみ | — |
+| メディア | macOS 15 以降のシステム設定で有効にできる無料の MP4 HEVC (hev1) 補助デコード | 対応するローカル MKV、WebM、AVI などの再生 |
 | Mermaid | Markdown 内の Mermaid フェンス付きソースの構文強調表示 | 単独の `.mmd` / `.mermaid` と Markdown 内の図（macOS 14.4 以降） |
 | ログとレポート | `.log` / `.out` / `.trace`、`.crash`、`.ips`、認識された JSONL / NDJSON ログの構文強調表示 | 制限内の要約と構造化された詳細。Android Logcat / Android Studio のレイアウトを含む |
 | データベース | SQLite の概要とテーブル構造（`.sqlite`、`.sqlite3`、`.db`、`.db3`、`.s3db`、`.sdb`） | 読み取り専用レコードページと BLOB の先頭部分 |
@@ -46,16 +47,14 @@ Peeka は、開発者向けのファイルプレビューを Finder に追加す
 
 実際の表示は内容と macOS による拡張機能の選択に依存します。TypeScript の `.ts` / `.mts`、dotenv、AAR、TXT / TEXT、IPS、一部の plist / CSV にはプロバイダや振り分けの既知の制約があります。YAML と TOML の構造ビューは構文の一部に対応します。TXT / TEXT はプレーンテキストとして表示し、ログや文書の自動判別は行いません。
 
-## 0.1.9 の新機能
+## 0.2.1 の新機能
 
-- Xcode プロジェクト、Workspace、Scheme、xcconfig、Swift Package の概要を追加。基本概要と独立ファイルの Source は無料、宣言と依存関係の詳細は Pro です。
-- Apple アプリのビルド情報と、Pro のコンポーネント・リンク依存関係・プライバシー宣言概要を追加。
-- Apple Archive 一覧と `.skill` ZIP プレビューを追加。Android AAR は APK と共通の概要で取得可能な SDK とリソース統計を表示。
-- 各言語のオフラインヘルプと無視ルール専用ハイライトを追加。
-- ネイティブ表、アーカイブ詳細、ツリー展開、SQLite の選択表示、Markdown レイアウトを改善。
-- オフライン Mermaid エンジンを更新し、`.mmd` の認識とズーム率表示を改善。図には Pro と macOS 14.4 以降が必要です。
-- 上限付き解析、キャンセル、破損・不完全なプレビューの復旧を改善。
-- Finder のファイルサムネイルは保留。クイックルックの内容とウインドウ内アイコンは引き続き利用できます。
+- Peeka Proで対応するローカルMKV、WebM、AVIなどを再生できます。シーク、音量、消音に対応。スペースキーで開くと再生し、Finderのカラムでは最初のフレームで一時停止します。
+- macOS 15以降で対応MP4の無料HEVC (hev1)補助デコードを追加しました。システム設定のメディア機能拡張で有効にできます。
+- 形式のプレビューをグループ単位で切り替えられます。メディア画面にコーデックの例を表示し、設定と互換性をヘルプに掲載しました。
+- Mermaid図をウインドウに合わせたときに中央に配置します。.tsと.mtsのTypeScript表示は引き続き無料です。
+
+[正式版のリリースノート](https://mellowbit.studio/ja/peeka/release-notes/)
 
 ## 使い始める
 
@@ -86,7 +85,7 @@ Peeka は、開発者向けのファイルプレビューを Finder に追加す
 
 ## AI エージェントスキル
 
-公開 [`peeka` スキル（英語）](skills/peeka/SKILL.md)のバージョンは **0.1.9** です。Codex、Claude Code などの互換エージェントが、インストール、対応形式、無料・Pro 機能、プレビュー設定、問題解決を支援します。
+公開 [`peeka` スキル（英語）](skills/peeka/SKILL.md)のバージョンは **0.2.1** です。Codex、Claude Code などの互換エージェントが、インストール、対応形式、無料・Pro 機能、プレビュー設定、問題解決を支援します。
 
 リポジトリのデフォルトブランチへの公開後にインストールできます。
 

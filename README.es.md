@@ -10,13 +10,13 @@ Peeka es una app nativa de macOS que añade al Finder vistas previas pensadas pa
 
 Requiere **macOS 14 o posterior**; la representación gráfica de Mermaid requiere **macOS 14.4+** y Pro. Disponible en **inglés, chino simplificado y tradicional, japonés, coreano, alemán, francés y español**.
 
-**Peeka 0.1.9 ha superado la revisión y está disponible en el Mac App Store.** Actualiza desde el App Store para usar las nuevas vistas previas.
+**Peeka 0.2.1 ya está disponible en el Mac App Store.**
 
-**Peeka 0.2.0 ha superado la revisión de TestFlight y ya está disponible en versión beta.** [Unirse a TestFlight](https://testflight.apple.com/join/5jM8yxDB).
+**Peeka 0.2.0 es la última versión aprobada para TestFlight.** [Unirse a TestFlight](https://testflight.apple.com/join/5jM8yxDB).
 
 ## Funciones
 
-Estas funciones están disponibles en 0.1.9. Consulta las [novedades](#novedades-de-019) desde la versión 0.1.7.
+Estas funciones están disponibles en 0.2.1. Consulta las [novedades](#novedades-de-021) desde la versión 0.1.9.
 
 - **Paquetes de aplicaciones:** consulta los iconos, nombres, identificadores, versiones, requisitos del sistema y arquitecturas disponibles en paquetes Android y Apple.
 - **Código fuente:** resaltado de sintaxis, números de línea, selección y copia de texto nativas para lenguajes habituales. Activa o desactiva las vistas previas por lenguaje.
@@ -39,6 +39,7 @@ Estas funciones están disponibles en 0.1.9. Consulta las [novedades](#novedades
 | Xcode / Swift Package | Resúmenes básicos y Source para archivos de texto independientes | Ajustes de compilación declarados, detalles de dependencias y parámetros de Scheme disponibles |
 | Código fuente | 205 perfiles léxicos sin conexión para lenguajes, plantillas, sombreadores, scripts de compilación y configuración; SQL, Diff / Patch, Protobuf, GraphQL | — |
 | Documentos y configuración | Markdown, JSON / JSONL / NDJSON, XML, YAML, TOML, INI, properties, EditorConfig, plist y configuraciones Apple relacionadas, CSV / TSV, TXT / TEXT como texto sin formato; solo nombres de claves en dotenv | — |
+| Contenido multimedia | Decodificación HEVC (hev1) gratuita de MP4 compatibles desde macOS 15, en Ajustes del Sistema | Reproducción de vídeos locales compatibles como MKV, WebM y AVI |
 | Mermaid | Código resaltado de bloques Mermaid en Markdown | Archivos `.mmd` / `.mermaid` independientes y diagramas Markdown (macOS 14.4+) |
 | Registros e informes | Texto resaltado de `.log` / `.out` / `.trace`, `.crash`, `.ips` y registros JSONL / NDJSON reconocidos | Resúmenes limitados y detalles estructurados, con diseños Android Logcat / Android Studio |
 | Bases de datos | Resúmenes SQLite y estructuras de tablas (`.sqlite`, `.sqlite3`, `.db`, `.db3`, `.s3db`, `.sdb`) | Páginas de registros de solo lectura e inicio de BLOB |
@@ -46,16 +47,14 @@ Estas funciones están disponibles en 0.1.9. Consulta las [novedades](#novedades
 
 La disponibilidad depende del contenido y de que macOS elija la extensión de Peeka. TypeScript `.ts` / `.mts`, dotenv, AAR, TXT / TEXT, IPS y algunos plist / CSV tienen limitaciones conocidas de proveedor o asignación. Las vistas estructuradas YAML y TOML admiten un subconjunto limitado de su sintaxis. TXT / TEXT se mantiene como texto sin formato, sin detección automática de registros o documentos.
 
-## Novedades de 0.1.9
+## Novedades de 0.2.1
 
-- Nuevos resúmenes de Xcode, Workspace, Scheme, xcconfig y Swift Package. Resúmenes básicos y Source de archivos independientes gratuitos. Pro añade declaraciones y detalles de las dependencias.
-- Nueva información de compilación Apple y resúmenes Pro de componentes, dependencias enlazadas y declaraciones de privacidad.
-- Nuevas listas Apple Archive y vistas ZIP `.skill`. Android AAR comparte el resumen APK con los SDK y estadísticas de recursos disponibles.
-- Nueva ayuda sin conexión localizada y resaltado específico de reglas de exclusión.
-- Mejoras en tablas nativas, detalles de archivos comprimidos, expansión del árbol, selección SQLite y presentación Markdown.
-- Motor Mermaid sin conexión actualizado. Se mejoraron el reconocimiento de archivos `.mmd` y la indicación del porcentaje de zoom. Los diagramas requieren Pro y macOS 14.4+.
-- Mejoras en análisis limitado, cancelación y recuperación de vistas incompletas o dañadas.
-- Las miniaturas de archivos Finder se aplazan en esta versión. Se mantienen las vistas de Vista Rápida y los iconos de ventana.
+- Peeka Pro reproduce vídeos locales compatibles, como MKV, WebM y AVI, con controles de posición, volumen y silencio. La ventana de Espacio reproduce automáticamente y la vista por columnas se abre en pausa en el primer fotograma.
+- Se añade decodificación HEVC (hev1) gratuita para MP4 compatibles desde macOS 15. Actívala en las extensiones multimedia.
+- Activa o desactiva formatos por grupo. La sección multimedia muestra ejemplos de códecs y la ayuda explica la configuración y la compatibilidad.
+- Los diagramas Mermaid se centran al ajustarlos a la ventana. El resaltado de TypeScript para .ts y .mts sigue siendo gratuito.
+
+[Notas de la versión del Mac App Store](https://mellowbit.studio/es/peeka/release-notes/)
 
 ## Primeros pasos
 
@@ -86,7 +85,7 @@ Los límites de recursos y compatibilidad se aplican tanto a las vistas gratuita
 
 ## Skill para agentes de IA
 
-El [skill público `peeka` (inglés)](skills/peeka/SKILL.md), versión **0.1.9**, ayuda a Codex, Claude Code y otros agentes compatibles a instalar la app, explicar formatos y funciones gratuitas/Pro, controlar vistas previas y resolver problemas.
+El [skill público `peeka` (inglés)](skills/peeka/SKILL.md), versión **0.2.1**, ayuda a Codex, Claude Code y otros agentes compatibles a instalar la app, explicar formatos y funciones gratuitas/Pro, controlar vistas previas y resolver problemas.
 
 Cuando se publique en la rama predeterminada del repositorio, instálalo con:
 

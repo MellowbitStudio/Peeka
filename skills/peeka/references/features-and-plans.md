@@ -1,6 +1,17 @@
 # Features, supported formats, and plans
 
-Peeka **0.1.9** is available on the Mac App Store, as confirmed by the maintainer on **2026-11-08**. The feature matrix below follows the 0.1.9 app tag and release materials. Check the installed version, visible controls, and Finder provider when behavior differs.
+Peeka **0.2.1** is available on the Mac App Store. The feature matrix below follows the 0.2.1 release. Check the installed version, visible controls, and Finder provider when behavior differs.
+
+## App Store 0.2.1
+
+Changes since Mac App Store 0.1.9.
+
+- Pro adds Finder playback of compatible local videos with play/pause, seeking, volume and mute. Space opens a playing preview, while Finder column view starts paused.
+- The free Peeka HEVC (hev1) media extension supplements playback of compatible MP4 files on macOS 15 or later. Enable it from System Settings.
+- Turn preview formats on or off by group. The Media section lists example codecs, and offline Help covers setup and compatibility.
+- Mermaid diagrams center in Fit mode. TypeScript highlighting for source files with .ts and .mts extensions remains free.
+
+See the [media guide](media-preview.md) for supported containers, setup and troubleshooting.
 
 ## App Store 0.1.9
 
@@ -17,7 +28,7 @@ Changes since 0.1.7.
 
 | Capability | Behavior |
 | --- | --- |
-| Application packages | Show available icons, names, identifiers, versions, system requirements, and architectures for Android and Apple packages. Available embedded icons can appear inside previews. Finder thumbnails are deferred in 0.1.9. |
+| Application packages | Show available icons, names, identifiers, versions, system requirements, and architectures for Android and Apple packages. Available embedded icons can appear inside previews. Finder thumbnails are deferred. |
 | DMG / flat PKG | Show metadata and bounded embedded-app names/icons without mounting images, installing packages, executing scripts, or extracting files to disk. Partial inspection is distinct from finding no app. |
 | Source code | Lightweight syntax highlighting, line numbers, native selection and copy; each source language has its own preview switch. Highlighting does not validate or execute code. |
 | Markdown | Native formatted documents with highlighted code blocks, horizontally scrolling tables, read-only task lists, and permitted local images. Mermaid fences have separate source/diagram rules below. |
@@ -26,6 +37,7 @@ Changes since 0.1.7.
 | Logs and crash reports | Free highlighted source with line numbers; Pro adds bounded summaries and structured details for recognized logs, Android Logcat, `.crash`, and supported `.ips` reports. |
 | SQLite | Free summaries and table structure; Pro adds read-only record pages and BLOB prefix previews. |
 | Archives | Bounded List / Split views with folder navigation, without extraction or previews of contained file contents. |
+| Media | Pro plays compatible local video files in Finder. The free HEVC (hev1) decoder supports compatible MP4 files on macOS 15+. |
 | Local processing | Contents and metadata are processed on the Mac. No Peeka account is required. The interface supports English, Simplified/Traditional Chinese, Japanese, Korean, German, French, and Spanish. |
 
 ## Free and Pro format matrix
@@ -48,7 +60,8 @@ The **Pro additions** column supplements free capabilities. The app requires **m
 | SQLite | Database summaries, table switching and schema | Read-only record pages and bounded BLOB prefixes | At most 100 rows/page and 4 KiB BLOB prefix; no editing, record search/filter/sort, repair or export |
 | ZIP / TAR / gzip / Java archives | ZIP/ZIP64, ZIP-based `.skill`, TAR, TAR.GZ/TGZ, GZ metadata, JAR/WAR listings | Supported 7z listings; JAR/WAR manifest details | No extraction or member-content preview; `.skill` does not render SKILL.md, install or execute skills |
 | Apple Archive | Bounded directory/metadata listing, folder navigation, sorting and basic statistics | No delivered Pro additions | Content recognition distinguishes it from Android AAR; encrypted AEA only reports unavailable directory; advanced search/metadata/statistics/compression analysis are planned |
-| Finder thumbnails | Deferred in 0.1.9 | — | Quick Look preview-window icons remain available |
+| Media | Supplemental HEVC (hev1) MP4 decoding on macOS 15+ | Playback for compatible local MKV, WebM, AVI and other containers | Codec compatibility varies. Enable the free decoder in System Settings. See [media previews](media-preview.md). |
+| Finder thumbnails | Deferred | — | Quick Look preview-window icons remain available |
 
 ### Xcode and Swift Package detail boundaries
 
@@ -67,13 +80,13 @@ For unlisted suffixes, inspect the installed format catalog or current official 
 
 ## When to pay and when not to pay
 
-Use the 0.1.9 matrix above and verify the installed version. Decide from the desired result, not just the suffix or the fact that a preview failed. For a different installed version, check its visible entitlement controls and current official documentation before asserting a changed boundary.
+Use the matrix above and verify the installed version. Decide from the desired result, not just the suffix or the fact that a preview failed. For a different installed version, check its visible entitlement controls and current official documentation before asserting a changed boundary.
 
 | User's goal | Payment guidance |
 | --- | --- |
 | Read source/configuration, formatted Markdown, or Diff / Patch in any of its four modes | Free is enough. JSON / YAML / TOML / INI Source, Outline, and Mindmap are also free within their parsing limits. |
 | Inspect basic APK / IPA / APP / APPEX information or supported DMG / flat PKG metadata and embedded-app information | Free is enough for the basic information. Consider Pro only for the available permission/signing or other paid details listed in the matrix. |
-| See Finder thumbnails | Deferred in 0.1.9. Icons inside Quick Look previews remain available. |
+| See Finder thumbnails | Deferred. Icons inside Quick Look previews remain available. |
 | Read a log or crash report as highlighted source | Free is enough. Consider Pro for recognized structured details and summaries; Pro does not symbolicate or diagnose a crash. |
 | Inspect SQLite schema | Free is enough. Consider Pro for read-only record pages or bounded BLOB prefixes; it does not add database editing, search, or export. |
 | Browse ZIP / TAR / TGZ or JAR / WAR entries, or inspect GZ metadata | Free is enough within the supported listing scope. Consider Pro for supported 7z listings or JAR / WAR manifest details; neither tier extracts or previews entry contents. |
@@ -81,7 +94,9 @@ Use the 0.1.9 matrix above and verify the installed version. Decide from the des
 | Inspect Apple Archive | Supported basic listing is free; advanced planned features are not a reason to purchase. |
 | Inspect Xcode / Swift Package files | Start with free summaries/lists or available Source. Consider Pro only for the specific structured detail above; Workspace references have no paid addition. |
 | Read Mermaid source in a Markdown fence | Free is enough. Pro and macOS 14.4+ are needed for rendered diagrams and standalone `.mmd` / `.mermaid` previews. Do not promise free standalone Mermaid previews. |
-| Preview AAB / APKS / XAPK / APKM, XCArchive / XCFramework / Framework / dSYM, provisioning profiles, or dylib | These are Pro formats in 0.1.9. Consider purchase only if the supported information meets the user's need; for example, dSYM preview does not expand symbols. |
+| Preview AAB / APKS / XAPK / APKM, XCArchive / XCFramework / Framework / dSYM, provisioning profiles, or dylib | These are Pro formats. Consider purchase only if the supported information meets the user's need; for example, dSYM preview does not expand symbols. |
+| Play a compatible MKV, WebM, AVI or other supported local video in Peeka | Requires Pro and the relevant Media format switch. Verify codecs and provider before recommending purchase. |
+| Decode a compatible HEVC (hev1) MP4 on macOS 15+ | Free. Enable Peeka HEVC (hev1) under Media Extensions in System Settings. |
 | Fix a missing preview, a disabled extension, a provider conflict, unsupported syntax/content, or a partial listing | Diagnose the cause first. Payment is relevant only when the requested supported capability is actually gated by Pro; it does not fix routing, compatibility, or resource limits. |
 | Use a Pro feature after already buying it | Check entitlement and use Restore Purchases first. Do not recommend paying again as a troubleshooting step. |
 
@@ -126,7 +141,7 @@ Recognized Logcat layouts include `brief`, `process`, `tag`, `thread`, `time`, `
 
 ## Other limits that affect answers
 
-- **Finder routing:** In 0.1.9, `.aar` and exact `com.apple.archive` requests are distinguished by bounded content recognition, with separate Android AAR / Apple Archive / ZIP switches. Peeka registers additional exact filename/type routes, including code-first handling of conflicting suffixes such as `.ts` / `.mts` and `.cue`; actual provider selection remains with macOS. Dotfiles and extensionless files with exact `public.data` type can reach the generic fallback; SQLite still requires its magic bytes. TXT / TEXT, IPS, other dotenv suffixes, and other provider conflicts remain limited. See [routing details](source-coverage.md#finder-routing-and-conflicts). Pro does not force provider selection or add arbitrary-file support.
+- **Finder routing:** `.aar` and exact `com.apple.archive` requests are distinguished by bounded content recognition, with separate Android AAR / Apple Archive / ZIP switches. Peeka registers additional exact filename/type routes, including code-first registration for conflicting suffixes such as `.ts` / `.mts` and `.cue`. Peeka 0.2.1 checks content to route TypeScript and compatible transport streams separately; actual provider selection remains with macOS. Dotfiles and extensionless files with exact `public.data` type can reach the generic fallback; SQLite still requires its magic bytes. TXT / TEXT, IPS, other dotenv suffixes, and other provider conflicts remain limited. See [routing details](source-coverage.md#finder-routing-and-conflicts). Pro does not force provider selection or add arbitrary-file support.
 - **Markdown and text:** Most source previews read at most 1 MiB of UTF-8. Markdown images require authorized regular local files inside the document directory; remote/data URLs, path traversal, and symlinks are rejected. Missing or inaccessible images show alternate text/reasons. Raw HTML is displayed safely, without execution. CSV / TSV shows source and summaries, not a spreadsheet editor.
 - **Plist and dotenv:** Binary/OpenStep plist can show key-name summaries instead of full source; invalid binary plist does not fall back to garbled text. dotenv intentionally exposes keys only, including names such as `.env.local` and `.env.txt`; no Outline/Mindmap or secret-value display.
 - **Android:** Pro permission lists are capped at 12; available manifest summaries include application flags, component counts, declared deep-link rules, technologies, resources, and contents. Missing flags are not inferred as false; links are not domain-verified. Split containers summarize base-APK details, not an exhaustive aggregation of every split. AAR is an Android library, not an APK-set container.
@@ -134,7 +149,7 @@ Recognized Logcat layouts include `brief`, `process`, `tag`, `thread`, `time`, `
 - **SQLite:** Record pages contain at most 100 rows within 1 MiB; text cells are limited to 512 Unicode scalars. BLOB previews show at most 4 KiB; large WITHOUT ROWID BLOBs may remain size-only. No editing, repair, total row counting, record search/filter/sort, or export. A readonly recovery/locking error is not a request to modify the database.
 - **Archives:** Listings are no longer fixed to 256 entries. They remain bounded by entry, index-memory, scan, and cooperative time budgets, with partial-result explanations. Supported single-coder solid 7z layouts can list metadata with Pro; encrypted headers, external metadata, filter chains, and unsupported layouts may yield an unable-to-list state. GZ shows header metadata rather than payload browsing or a verified total uncompressed size.
 - **DMG / PKG:** Supported variants permit bounded app/icon discovery, not general payload browsing. Encrypted or unsupported variants and resource limits can leave partial results. Old directory-style PKG is unsupported. Finder thumbnails remain system icons.
-- **Product scope:** No delivered general Inspector, DEX analysis, rendered notebook reader, source-symbol Inspector, cross-file dependency inspection, comparison/export, Peeka font/video previews, or `.logarchive` support. The retained main-app log viewer has hidden menu/toolbar entries; use Finder Quick Look as the normal workflow.
+- **Product scope:** No delivered general Inspector, DEX analysis, rendered notebook reader, source-symbol Inspector, cross-file dependency inspection, comparison/export, Peeka font previews, or `.logarchive` support. The retained main-app log viewer has hidden menu/toolbar entries; use Finder Quick Look as the normal workflow.
 
 ## Purchase and restore
 

@@ -155,6 +155,12 @@ class FormatTests(unittest.TestCase):
         self.assertEqual(self.match("test.db")["tier"], "free")
         self.assertTrue(self.match("test.aar")["notes"])
 
+    def test_video_aliases_have_their_documented_tier_and_controls(self):
+        self.assertEqual(self.match("clip.MKV")["switch"], "Matroska")
+        self.assertEqual(self.match("clip.MKV")["tier"], "pro")
+        self.assertEqual(self.match("clip.M2TS")["switch"], "AVCHD / M2TS")
+        self.assertEqual(self.match("component.TSX")["tier"], "free")
+
     def test_catalog_identifiers_are_unique_across_similarly_named_languages(self):
         identifiers = [row["id"] for row in self.catalog["formats"]]
         self.assertEqual(len(identifiers), len(set(identifiers)))
@@ -229,6 +235,22 @@ class DiagnosisTests(unittest.TestCase):
                     self.assertEqual(report["format"]["support"], "needs_content_verification")
                     self.assertIsNone(report["format"]["switch"])
                     self.assertFalse(any("enable it directly" in step for step in report["next_steps"]))
+                    with self.assertRaisesRegex(doctor.DoctorError, "verify the format"):
+                        doctor.repair_plan(report)
+
+    def test_ambiguous_media_does_not_offer_a_format_switch_or_purchase(self):
+        with tempfile.TemporaryDirectory() as directory:
+            for name, tier in (("clip.TS", "unknown"), ("clip.mts", "unknown"),
+                               ("clip.mp4", "free")):
+                with self.subTest(name=name):
+                    target = Path(directory) / name
+                    target.touch()
+                    report = self.diagnose(target, [], {"uti": "public.data"})
+                    self.assertEqual(report["format"]["support"], "needs_content_verification")
+                    self.assertEqual(report["format"]["tier"], tier)
+                    self.assertIsNone(report["format"]["switch"])
+                    self.assertFalse(any("enable it directly" in step or "requires Pro." in step
+                                         for step in report["next_steps"]))
                     with self.assertRaisesRegex(doctor.DoctorError, "verify the format"):
                         doctor.repair_plan(report)
 

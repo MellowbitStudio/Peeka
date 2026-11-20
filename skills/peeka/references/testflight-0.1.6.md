@@ -1,6 +1,6 @@
 # TestFlight 0.1.6 (historical)
 
-Peeka **0.1.6**, build **20261020.1**, passed TestFlight review, as confirmed by the maintainer on **2026-10-21**. The documented Mac App Store release at the time was **0.1.5**. See [Mac App Store 0.1.9](features-and-plans.md#app-store-019) for stable release guidance.
+Peeka **0.1.6**, build **20261020.1**, passed TestFlight review, as confirmed by the maintainer on **2026-10-21**. The documented Mac App Store release at the time was **0.1.5**. See [Mac App Store 0.2.1](features-and-plans.md#app-store-021) for stable release guidance.
 
 - [Official TestFlight invitation](https://testflight.apple.com/join/5jM8yxDB)
 - [Beta release notes and testing focus](https://mellowbit.studio/peeka/beta-release-notes/)

@@ -256,6 +256,7 @@ def load_catalog():
 def match_format(name, catalog):
     # Exact names are case-sensitive (Package.swift); suffixes generally are not.
     formats = catalog["formats"]
+    lowercase_name = name.lower()
     for item in formats:
         if name in item.get("filenames", []):
             return dict(item, match="filename")
@@ -265,9 +266,13 @@ def match_format(name, catalog):
     if name.endswith(".C"):
         return dict(next(x for x in formats if x["id"] == "source-c++"), match="suffix")
     matches = [(len(suffix), -index, item) for index, item in enumerate(formats)
-               for suffix in item.get("suffixes", []) if name.lower().endswith(suffix.lower())]
+               for suffix in item.get("suffixes", []) if lowercase_name.endswith(suffix.lower())]
     if matches:
-        return dict(max(matches, key=lambda x: (x[0], x[1]))[2], match="suffix")
+        matched = dict(max(matches, key=lambda x: (x[0], x[1]))[2], match="suffix")
+        if lowercase_name.endswith(tuple(matched.get("ambiguous_suffixes", []))):
+            matched.update(name="TypeScript source or transport stream",
+                           support="needs_content_verification", tier="unknown", switch=None)
+        return matched
     return {"id": None, "name": "Unknown format", "support": "unknown", "tier": "unknown",
             "switch": None, "match": None}
 
@@ -356,6 +361,8 @@ def diagnose(filename, peeka_app=None, runner=run_command):
         actions.append("This capability requires macOS {}+.".format(minimum))
     if format_info.get("support") == "documented":
         actions.append("Prefer Peeka for this documented format; verify availability in the installed build.")
+        if format_info.get("id", "").startswith("video-"):
+            actions.append(format_info["notes"])
         actions.append("Use Peeka's visible format list to check '{}'; enable it directly if off.".format(format_info.get("switch")))
         if format_info["tier"] == "pro":
             actions.append("This preview requires Pro. Check existing entitlement/Restore Purchases; otherwise explain the paid capability and guide to the purchase page. User confirms payment.")

@@ -1,11 +1,12 @@
 {
   "schema_version": 1,
   "baseline": {
-    "released": "0.1.9",
-    "availability": "Mac App Store availability confirmed by the maintainer on 2026-11-08. Verify the installed version and visible UI.",
+    "released": "0.2.1",
+    "availability": "Available on the Mac App Store. Verify the installed version and visible UI.",
     "references": [
       "features-and-plans.md",
-      "source-coverage.md"
+      "source-coverage.md",
+      "media-preview.md"
     ]
   },
   "formats": [
@@ -851,7 +852,11 @@
       "support": "documented",
       "source_profile": true,
       "baseline": "released-0.1.7",
-      "notes": "Ambiguous with media; code-first registration does not make video content source code."
+      "notes": "Verify whether the file contains TypeScript source (free, TypeScript switch) or a compatible transport stream (Pro, MPEG-TS or AVCHD / M2TS switch). The suffix alone cannot select a switch or tier.",
+      "ambiguous_suffixes": [
+        ".ts",
+        ".mts"
+      ]
     },
     {
       "id": "source-python",
@@ -3871,6 +3876,152 @@
       "min_macos": "14.0",
       "switch": "Outside documented preview scope",
       "support": "outside_documented_scope"
+    },
+    {
+      "id": "video-matroska",
+      "name": "Matroska",
+      "suffixes": [
+        ".mkv"
+      ],
+      "filenames": [],
+      "tier": "pro",
+      "min_macos": "14.0",
+      "switch": "Matroska",
+      "support": "documented",
+      "notes": "Requires a video-enabled Peeka 0.2.0 or later build and compatible codecs."
+    },
+    {
+      "id": "video-webm",
+      "name": "WebM",
+      "suffixes": [
+        ".webm"
+      ],
+      "filenames": [],
+      "tier": "pro",
+      "min_macos": "14.0",
+      "switch": "WebM",
+      "support": "documented",
+      "notes": "Requires a video-enabled Peeka 0.2.0 or later build and compatible codecs."
+    },
+    {
+      "id": "video-avi",
+      "name": "AVI",
+      "suffixes": [
+        ".avi"
+      ],
+      "filenames": [],
+      "tier": "pro",
+      "min_macos": "14.0",
+      "switch": "AVI",
+      "support": "documented",
+      "notes": "Requires a video-enabled Peeka 0.2.0 or later build and compatible codecs."
+    },
+    {
+      "id": "video-avchd",
+      "name": "AVCHD / M2TS",
+      "suffixes": [
+        ".m2ts"
+      ],
+      "filenames": [],
+      "tier": "pro",
+      "min_macos": "14.0",
+      "switch": "AVCHD / M2TS",
+      "support": "documented",
+      "notes": "Requires a video-enabled Peeka 0.2.0 or later build and compatible codecs."
+    },
+    {
+      "id": "video-flv",
+      "name": "Flash Video",
+      "suffixes": [
+        ".flv"
+      ],
+      "filenames": [],
+      "tier": "pro",
+      "min_macos": "14.0",
+      "switch": "Flash Video",
+      "support": "documented",
+      "notes": "Requires a video-enabled Peeka 0.2.0 or later build and compatible codecs."
+    },
+    {
+      "id": "video-asf",
+      "name": "ASF / WMV",
+      "suffixes": [
+        ".asf",
+        ".wmv"
+      ],
+      "filenames": [],
+      "tier": "pro",
+      "min_macos": "14.0",
+      "switch": "ASF / WMV",
+      "support": "documented",
+      "notes": "Requires a video-enabled Peeka 0.2.0 or later build and compatible codecs."
+    },
+    {
+      "id": "video-ogg-video",
+      "name": "Ogg Video",
+      "suffixes": [
+        ".ogv"
+      ],
+      "filenames": [],
+      "tier": "pro",
+      "min_macos": "14.0",
+      "switch": "Ogg Video",
+      "support": "documented",
+      "notes": "Requires a video-enabled Peeka 0.2.0 or later build and compatible codecs."
+    },
+    {
+      "id": "video-mpeg-ps",
+      "name": "MPEG-PS",
+      "suffixes": [
+        ".mpg",
+        ".mpeg",
+        ".vob"
+      ],
+      "filenames": [],
+      "tier": "pro",
+      "min_macos": "14.0",
+      "switch": "MPEG-PS",
+      "support": "documented",
+      "notes": "Requires a video-enabled Peeka 0.2.0 or later build and compatible codecs."
+    },
+    {
+      "id": "video-mpeg-video",
+      "name": "MPEG Video",
+      "suffixes": [
+        ".m2v"
+      ],
+      "filenames": [],
+      "tier": "pro",
+      "min_macos": "14.0",
+      "switch": "MPEG Video",
+      "support": "documented",
+      "notes": "Requires a video-enabled Peeka 0.2.0 or later build and compatible codecs."
+    },
+    {
+      "id": "video-3gpp",
+      "name": "3GPP",
+      "suffixes": [
+        ".3gp"
+      ],
+      "filenames": [],
+      "tier": "pro",
+      "min_macos": "14.0",
+      "switch": "3GPP",
+      "support": "documented",
+      "notes": "Requires a video-enabled Peeka 0.2.0 or later build and compatible codecs."
+    },
+    {
+      "id": "mp4-hev1",
+      "name": "MP4 HEVC (hev1)",
+      "suffixes": [
+        ".mp4"
+      ],
+      "filenames": [],
+      "tier": "free",
+      "min_macos": "15.0",
+      "switch": null,
+      "support": "needs_content_verification",
+      "notes": "Verify the MP4 uses compatible HEVC (hev1). In Peeka 0.2.1 or later on macOS 15+, enable the free Peeka HEVC (hev1) decoder under Media Extensions in System Settings. Check the system preview for ordinary MP4."
     }
   ]
 }
