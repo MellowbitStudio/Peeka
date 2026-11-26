@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "baseline": {
-    "released": "0.2.1",
-    "availability": "Available on the Mac App Store. Verify the installed version and visible UI.",
+    "released": "0.2.3",
+    "availability": "Stable feature baseline. Check the Mac App Store and the installed version.",
     "references": [
       "features-and-plans.md",
       "source-coverage.md",
@@ -3153,7 +3153,12 @@
       "switch": "Device Tree",
       "support": "documented",
       "source_profile": true,
-      "baseline": "released-0.1.7"
+      "baseline": "released-0.1.7",
+      "ambiguous_suffixes": [
+        ".dts"
+      ],
+      "ambiguous_name": "Device Tree Source or raw DTS Core audio",
+      "notes": "Device Tree Source is free. Compatible raw DTS Core audio requires Pro and the DTS switch. Verify file contents."
     },
     {
       "id": "source-linker-script",
@@ -4012,7 +4017,7 @@
     },
     {
       "id": "mp4-hev1",
-      "name": "MP4 HEVC (hev1)",
+      "name": "Supplemental MP4 decoding",
       "suffixes": [
         ".mp4"
       ],
@@ -4021,7 +4026,175 @@
       "min_macos": "15.0",
       "switch": null,
       "support": "needs_content_verification",
-      "notes": "Verify the MP4 uses compatible HEVC (hev1). In Peeka 0.2.1 or later on macOS 15+, enable the free Peeka HEVC (hev1) decoder under Media Extensions in System Settings. Check the system preview for ordinary MP4."
+      "notes": "Verify compatible HEVC (hev1), H.264 (avc3) or 8-bit 4:2:0 FFV1. Enable the free Peeka Video Decoder under Media Extensions in System Settings on macOS 15+. Check the built-in system preview for ordinary MP4."
+    },
+    {
+      "id": "audio-mp3",
+      "name": "MP3",
+      "suffixes": [
+        ".mp3",
+        ".mpga",
+        ".mpg3"
+      ],
+      "filenames": [],
+      "tier": "free",
+      "min_macos": "14.0",
+      "switch": "MP3",
+      "support": "documented",
+      "notes": "Compatible MPEG Audio Layer III audio in a playback-enabled Peeka 0.2.3 build."
+    },
+    {
+      "id": "audio-mp2",
+      "name": "MP1 / MP2",
+      "suffixes": [
+        ".mp2",
+        ".mp1",
+        ".m2a",
+        ".mpa"
+      ],
+      "filenames": [],
+      "tier": "free",
+      "min_macos": "14.0",
+      "switch": "MP1 / MP2",
+      "support": "documented",
+      "notes": "Compatible MPEG Audio Layers I / II audio in a playback-enabled Peeka 0.2.3 build."
+    },
+    {
+      "id": "audio-m4a",
+      "name": "M4A",
+      "suffixes": [
+        ".m4a"
+      ],
+      "filenames": [],
+      "tier": "free",
+      "min_macos": "14.0",
+      "switch": "M4A",
+      "support": "documented",
+      "notes": "Compatible AAC / ALAC audio in a playback-enabled Peeka 0.2.3 build."
+    },
+    {
+      "id": "audio-aac",
+      "name": "AAC",
+      "suffixes": [
+        ".aac",
+        ".adts"
+      ],
+      "filenames": [],
+      "tier": "free",
+      "min_macos": "14.0",
+      "switch": "AAC",
+      "support": "documented",
+      "notes": "Compatible AAC (ADTS) audio in a playback-enabled Peeka 0.2.3 build."
+    },
+    {
+      "id": "audio-wave",
+      "name": "WAV",
+      "suffixes": [
+        ".wav",
+        ".wave",
+        ".bwf"
+      ],
+      "filenames": [],
+      "tier": "free",
+      "min_macos": "14.0",
+      "switch": "WAV",
+      "support": "documented",
+      "notes": "Compatible PCM audio in a playback-enabled Peeka 0.2.3 build."
+    },
+    {
+      "id": "audio-aiff",
+      "name": "AIFF",
+      "suffixes": [
+        ".aiff",
+        ".aif",
+        ".aifc"
+      ],
+      "filenames": [],
+      "tier": "free",
+      "min_macos": "14.0",
+      "switch": "AIFF",
+      "support": "documented",
+      "notes": "Compatible PCM audio in a playback-enabled Peeka 0.2.3 build."
+    },
+    {
+      "id": "audio-caf",
+      "name": "CAF",
+      "suffixes": [
+        ".caf"
+      ],
+      "filenames": [],
+      "tier": "free",
+      "min_macos": "14.0",
+      "switch": "CAF",
+      "support": "documented",
+      "notes": "Compatible PCM audio in a playback-enabled Peeka 0.2.3 build."
+    },
+    {
+      "id": "audio-flac",
+      "name": "FLAC",
+      "suffixes": [
+        ".flac"
+      ],
+      "filenames": [],
+      "tier": "free",
+      "min_macos": "14.0",
+      "switch": "FLAC",
+      "support": "documented",
+      "notes": "Compatible FLAC audio in a playback-enabled Peeka 0.2.3 build."
+    },
+    {
+      "id": "audio-ogg",
+      "name": "Ogg",
+      "suffixes": [
+        ".ogg",
+        ".oga"
+      ],
+      "filenames": [],
+      "tier": "free",
+      "min_macos": "14.0",
+      "switch": "Ogg",
+      "support": "documented",
+      "notes": "Compatible Vorbis / Opus / FLAC audio in a playback-enabled Peeka 0.2.3 build."
+    },
+    {
+      "id": "audio-opus",
+      "name": "Opus",
+      "suffixes": [
+        ".opus"
+      ],
+      "filenames": [],
+      "tier": "free",
+      "min_macos": "14.0",
+      "switch": "Opus",
+      "support": "documented",
+      "notes": "Compatible Ogg Opus audio in a playback-enabled Peeka 0.2.3 build."
+    },
+    {
+      "id": "audio-ac3",
+      "name": "AC-3",
+      "suffixes": [
+        ".ac3",
+        ".a52"
+      ],
+      "filenames": [],
+      "tier": "free",
+      "min_macos": "14.0",
+      "switch": "AC-3",
+      "support": "documented",
+      "notes": "Compatible Dolby Digital audio in a playback-enabled Peeka 0.2.3 build."
+    },
+    {
+      "id": "audio-wma",
+      "name": "WMA",
+      "suffixes": [
+        ".wma"
+      ],
+      "filenames": [],
+      "tier": "pro",
+      "min_macos": "14.0",
+      "switch": "WMA",
+      "support": "documented",
+      "notes": "Compatible WMA v1 / v2 / Pro audio in a playback-enabled Peeka 0.2.3 build."
     }
   ]
 }

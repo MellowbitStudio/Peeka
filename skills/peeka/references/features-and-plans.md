@@ -1,6 +1,16 @@
 # Features, supported formats, and plans
 
-Peeka **0.2.1** is available on the Mac App Store. The feature matrix below follows the 0.2.1 release. Check the installed version, visible controls, and Finder provider when behavior differs.
+The feature matrix follows Peeka **0.2.3** (build **20261126.1**). Check the installed version, visible controls, and Finder provider when behavior differs.
+
+## App Store 0.2.3
+
+Changes since Mac App Store 0.2.1.
+
+- Play compatible common audio files in Finder for free, with playback, seeking, volume and mute. Pro adds compatible WMA and raw DTS Core.
+- Peeka Video Decoder adds free supplemental decoding for compatible H.264 (avc3) and 8-bit 4:2:0 FFV1 in MP4 alongside HEVC (hev1). Enable the media extension on macOS 15 or later.
+- Video playback uses hardware decoding when available and falls back to software as needed. This release fixes backward seeking in certain avc3 clips and improves audio layout, playback handoff, accessibility labels and Pro entitlement refresh.
+
+See the [media guide](media-preview.md) for setup and compatibility.
 
 ## App Store 0.2.1
 
@@ -37,7 +47,7 @@ Changes since 0.1.7.
 | Logs and crash reports | Free highlighted source with line numbers; Pro adds bounded summaries and structured details for recognized logs, Android Logcat, `.crash`, and supported `.ips` reports. |
 | SQLite | Free summaries and table structure; Pro adds read-only record pages and BLOB prefix previews. |
 | Archives | Bounded List / Split views with folder navigation, without extraction or previews of contained file contents. |
-| Media | Pro plays compatible local video files in Finder. The free HEVC (hev1) decoder supports compatible MP4 files on macOS 15+. |
+| Media | Play common audio formats for free. Pro adds compatible WMA, raw DTS Core and local videos. Free supplemental MP4 decoding is available on macOS 15+. |
 | Local processing | Contents and metadata are processed on the Mac. No Peeka account is required. The interface supports English, Simplified/Traditional Chinese, Japanese, Korean, German, French, and Spanish. |
 
 ## Free and Pro format matrix
@@ -60,7 +70,8 @@ The **Pro additions** column supplements free capabilities. The app requires **m
 | SQLite | Database summaries, table switching and schema | Read-only record pages and bounded BLOB prefixes | At most 100 rows/page and 4 KiB BLOB prefix; no editing, record search/filter/sort, repair or export |
 | ZIP / TAR / gzip / Java archives | ZIP/ZIP64, ZIP-based `.skill`, TAR, TAR.GZ/TGZ, GZ metadata, JAR/WAR listings | Supported 7z listings; JAR/WAR manifest details | No extraction or member-content preview; `.skill` does not render SKILL.md, install or execute skills |
 | Apple Archive | Bounded directory/metadata listing, folder navigation, sorting and basic statistics | No delivered Pro additions | Content recognition distinguishes it from Android AAR; encrypted AEA only reports unavailable directory; advanced search/metadata/statistics/compression analysis are planned |
-| Media | Supplemental HEVC (hev1) MP4 decoding on macOS 15+ | Playback for compatible local MKV, WebM, AVI and other containers | Codec compatibility varies. Enable the free decoder in System Settings. See [media previews](media-preview.md). |
+| Audio | Compatible MP3, MP1/MP2, M4A, AAC, WAV, AIFF, CAF, FLAC, Ogg, Opus and AC-3 | Compatible WMA and raw DTS Core | .dts can also be free Device Tree Source. See [media previews](media-preview.md). |
+| Video | Supplemental HEVC (hev1), H.264 (avc3) and 8-bit 4:2:0 FFV1 decoding for compatible MP4 on macOS 15+ | Playback for compatible local MKV, WebM, AVI and other containers | Enable Peeka Video Decoder in System Settings. Playback depends on the codecs and file contents. |
 | Finder thumbnails | Deferred | — | Quick Look preview-window icons remain available |
 
 ### Xcode and Swift Package detail boundaries
@@ -96,7 +107,9 @@ Use the matrix above and verify the installed version. Decide from the desired r
 | Read Mermaid source in a Markdown fence | Free is enough. Pro and macOS 14.4+ are needed for rendered diagrams and standalone `.mmd` / `.mermaid` previews. Do not promise free standalone Mermaid previews. |
 | Preview AAB / APKS / XAPK / APKM, XCArchive / XCFramework / Framework / dSYM, provisioning profiles, or dylib | These are Pro formats. Consider purchase only if the supported information meets the user's need; for example, dSYM preview does not expand symbols. |
 | Play a compatible MKV, WebM, AVI or other supported local video in Peeka | Requires Pro and the relevant Media format switch. Verify codecs and provider before recommending purchase. |
-| Decode a compatible HEVC (hev1) MP4 on macOS 15+ | Free. Enable Peeka HEVC (hev1) under Media Extensions in System Settings. |
+| Play compatible MP3, FLAC or other common audio formats | Free. Enable the matching Audio format switch. |
+| Play compatible WMA or raw DTS Core | Requires Pro and the matching Audio format switch. Device Tree Source remains free. |
+| Decode a compatible HEVC (hev1), H.264 (avc3) or 8-bit 4:2:0 FFV1 MP4 on macOS 15+ | Free. Enable Peeka Video Decoder under Media Extensions in System Settings. |
 | Fix a missing preview, a disabled extension, a provider conflict, unsupported syntax/content, or a partial listing | Diagnose the cause first. Payment is relevant only when the requested supported capability is actually gated by Pro; it does not fix routing, compatibility, or resource limits. |
 | Use a Pro feature after already buying it | Check entitlement and use Restore Purchases first. Do not recommend paying again as a troubleshooting step. |
 

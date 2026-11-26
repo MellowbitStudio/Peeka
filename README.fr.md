@@ -10,13 +10,13 @@ Peeka est une app macOS native qui ajoute au Finder des aperçus adaptés aux d�
 
 Nécessite **macOS 14 ou ultérieur** ; le rendu des diagrammes Mermaid nécessite **macOS 14.4+** et Pro. Disponible en **anglais, chinois simplifié et traditionnel, japonais, coréen, allemand, français et espagnol**.
 
-**Peeka 0.2.1 est maintenant disponible sur le Mac App Store.**
+**Peeka 0.2.3 a été validée par le Mac App Store.**
 
-**Peeka 0.2.0 est la dernière version approuvée pour TestFlight.** [Rejoindre TestFlight](https://testflight.apple.com/join/5jM8yxDB).
+**Peeka 0.2.2 est la dernière version approuvée pour TestFlight.** [Rejoindre TestFlight](https://testflight.apple.com/join/5jM8yxDB).
 
 ## Fonctionnalités
 
-Ces fonctionnalités sont disponibles dans la version 0.2.1. Consultez les [nouveautés](#nouveautés-de-la-version-021) depuis la version 0.1.9.
+Ces fonctionnalités sont disponibles dans la version 0.2.3. Consultez les [nouveautés](#nouveautés-de-la-version-023) depuis la version 0.2.1.
 
 - **Paquets d’applications :** consultez les icônes, noms, identifiants, versions, exigences système et architectures disponibles dans les paquets Android et Apple.
 - **Code source :** coloration syntaxique, numéros de ligne, sélection et copie natives pour les langages courants. Activez ou désactivez les aperçus par langage.
@@ -39,7 +39,7 @@ Ces fonctionnalités sont disponibles dans la version 0.2.1. Consultez les [nouv
 | Xcode / Swift Package | Résumés de base et Source pour les fichiers texte autonomes | Paramètres de compilation déclarés, détails des dépendances et paramètres de Scheme, selon disponibilité |
 | Code source | 205 profils lexicaux hors ligne pour langages, modèles, shaders, scripts de compilation et configurations ; SQL, Diff / Patch, Protobuf, GraphQL | — |
 | Documents et configuration | Markdown, JSON / JSONL / NDJSON, XML, YAML, TOML, INI, properties, EditorConfig, plist et configurations Apple associées, CSV / TSV, TXT / TEXT en texte brut ; noms de clés uniquement pour dotenv | — |
-| Médias | Décodage HEVC (hev1) gratuit pour les MP4 compatibles, à activer dans Réglages Système sous macOS 15 ou ultérieur | Lecture de fichiers vidéo locaux compatibles, dont MKV, WebM et AVI |
+| Médias | Lecture des formats audio courants. Décodage MP4 supplémentaire gratuit sous macOS 15 ou ultérieur | Lecture des WMA, flux DTS Core bruts et vidéos locales compatibles, dont MKV, WebM et AVI |
 | Mermaid | Code coloré des blocs Mermaid dans Markdown | Fichiers `.mmd` / `.mermaid` autonomes et diagrammes Markdown (macOS 14.4+) |
 | Journaux et rapports | Texte coloré des `.log` / `.out` / `.trace`, `.crash`, `.ips` et journaux JSONL / NDJSON reconnus | Résumés limités et détails structurés, avec présentations Android Logcat / Android Studio |
 | Bases de données | Résumés SQLite et structures des tables (`.sqlite`, `.sqlite3`, `.db`, `.db3`, `.s3db`, `.sdb`) | Pages d’enregistrements en lecture seule et début des BLOB |
@@ -47,12 +47,12 @@ Ces fonctionnalités sont disponibles dans la version 0.2.1. Consultez les [nouv
 
 L’aperçu dépend du contenu et du choix de l’extension Peeka par macOS. TypeScript `.ts` / `.mts`, dotenv, AAR, TXT / TEXT, IPS et certains fichiers plist / CSV ont des limites connues de fournisseur ou d’acheminement. Les vues structurées YAML et TOML prennent en charge un sous-ensemble limité de leur syntaxe. TXT / TEXT reste du texte brut, sans détection automatique de journal ou de document.
 
-## Nouveautés de la version 0.2.1
+## Nouveautés de la version 0.2.3
 
-- Peeka Pro lit les vidéos locales compatibles, dont MKV, WebM et AVI, avec déplacement dans la vidéo, volume et mode muet. La lecture démarre dans la fenêtre ouverte avec Espace et l’aperçu en colonnes reste en pause à la première image.
-- Décodage HEVC (hev1) supplémentaire gratuit pour les MP4 compatibles dès macOS 15, à activer dans les extensions multimédias.
-- Activez ou désactivez les formats par groupe. La section multimédia présente des exemples de codecs et l’aide détaille la configuration.
-- Les diagrammes Mermaid sont centrés en mode Ajuster. La coloration TypeScript des fichiers .ts et .mts reste gratuite.
+- Écoutez directement dans le Finder les fichiers compatibles en MP3, M4A, WAV, FLAC, Ogg et d’autres formats courants. Accédez à la position voulue et réglez ou coupez le son. Peeka Pro ajoute les WMA et les flux DTS Core bruts compatibles.
+- Peeka Video Decoder ajoute gratuitement le H.264 (avc3) et le FFV1 8 bits en 4:2:0 aux MP4 compatibles, en plus du HEVC (hev1). Activez l’extension multimédia sous macOS 15 ou ultérieur.
+- La lecture vidéo privilégie le décodage matériel et passe au logiciel au besoin. Correction des retours à une position antérieure dans certaines vidéos avc3.
+- Présentation audio et changement de fichier améliorés, libellés d’accessibilité localisés et actualisation de l’accès à Peeka Pro.
 
 [Notes de version du Mac App Store](https://mellowbit.studio/fr/peeka/release-notes/)
 
@@ -85,7 +85,7 @@ Les limites de ressources et de compatibilité s’appliquent aux aperçus gratu
 
 ## Skill pour agents IA
 
-Le [skill public `peeka` (anglais)](skills/peeka/SKILL.md), version **0.2.1**, aide Codex, Claude Code et d’autres agents compatibles à installer l’app, expliquer les formats et fonctions gratuites/Pro, gérer les aperçus et résoudre les problèmes.
+Le [skill public `peeka` (anglais)](skills/peeka/SKILL.md), version **0.2.3**, aide Codex, Claude Code et d’autres agents compatibles à installer l’app, expliquer les formats et fonctions gratuites/Pro, gérer les aperçus et résoudre les problèmes.
 
 Après publication dans la branche par défaut du dépôt, installez-le avec :
 

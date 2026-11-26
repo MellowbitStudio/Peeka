@@ -161,6 +161,15 @@ class FormatTests(unittest.TestCase):
         self.assertEqual(self.match("clip.M2TS")["switch"], "AVCHD / M2TS")
         self.assertEqual(self.match("component.TSX")["tier"], "free")
 
+    def test_audio_aliases_have_their_documented_tier_and_controls(self):
+        for filename, switch, tier in (("track.BWF", "WAV", "free"),
+                                       ("track.M4A", "M4A", "free"),
+                                       ("track.WMA", "WMA", "pro"),
+                                       ("board.dtsi", "Device Tree", "free")):
+            with self.subTest(filename=filename):
+                self.assertEqual(self.match(filename)["switch"], switch)
+                self.assertEqual(self.match(filename)["tier"], tier)
+
     def test_catalog_identifiers_are_unique_across_similarly_named_languages(self):
         identifiers = [row["id"] for row in self.catalog["formats"]]
         self.assertEqual(len(identifiers), len(set(identifiers)))
@@ -241,7 +250,7 @@ class DiagnosisTests(unittest.TestCase):
     def test_ambiguous_media_does_not_offer_a_format_switch_or_purchase(self):
         with tempfile.TemporaryDirectory() as directory:
             for name, tier in (("clip.TS", "unknown"), ("clip.mts", "unknown"),
-                               ("clip.mp4", "free")):
+                               ("clip.mp4", "free"), ("clip.DTS", "unknown")):
                 with self.subTest(name=name):
                     target = Path(directory) / name
                     target.touch()

@@ -10,18 +10,18 @@ Peeka 是一款原生 macOS 应用，为「访达」带来更适合开发者的�
 
 需要 **macOS 14 或更高版本**；Mermaid 图形另需 **macOS 14.4+** 和 Pro。支持**英语、简体中文、繁体中文、日语、韩语、德语、法语和西班牙语**。
 
-**Peeka 0.2.1 已在 Mac App Store 上架。**
+**Peeka 0.2.3 已通过 Mac App Store 审核。**
 
-**Peeka 0.2.0 是最近一次通过 TestFlight 审核的版本。** [加入 TestFlight](https://testflight.apple.com/join/5jM8yxDB)。
+**Peeka 0.2.2 是最近一次通过 TestFlight 审核的版本。** [加入 TestFlight](https://testflight.apple.com/join/5jM8yxDB)。
 
 ## 主要功能
 
-以下是 0.2.1 正式版的功能。相较于 0.1.9 的变化见 [0.2.1 更新内容](#021-更新内容)。
+以下是 0.2.3 正式版的功能。相较于 0.2.1 的变化见 [0.2.3 更新内容](#023-更新内容)。
 
-- **应用软件包：** 查看 Android 与 Apple 软件包中可用的图标、名称、标识符、版本、系统要求和架构。
-- **源码：** 常见开发语言支持语法高亮、行号、原生文本选择与复制。可在 Peeka 中按语言独立开启或关闭预览。
-- **Diff / Patch：** 免费提供 Source、Fluid、Blocks 和 Unified 视图，支持文件选择、原文件行号与增删统计；仅查看补丁，不应用补丁或读取所列文件。
-- **Markdown：** 阅读排版后的文档，支持代码块高亮、独立横向滚动表格、只读任务列表和获准访问的本地图片。
+- 在访达直接试听兼容的 MP3、M4A、WAV、FLAC、Ogg 等常见音频，支持播放、跳转、调节音量和静音。Peeka Pro 增加兼容的 WMA 和裸 DTS Core 播放。
+- Peeka Video Decoder 在 HEVC（hev1）之外，免费补充解码兼容 MP4 中的 H.264（avc3）和 8 位 4:2:0 FFV1。需 macOS 15 或更高版本，并在系统设置启用媒体扩展。
+- 视频播放优先使用可用的硬件解码，必要时自动切换到软件解码。修复部分 avc3 视频向后跳转的问题。
+- 调整音频预览布局，改善切换文件时的播放衔接，并更新多语言辅助功能标签和 Pro 权益刷新。
 - **Mermaid：** 预览独立图表或 Markdown 内图表，支持源码切换与矢量缩放、平移。图形渲染需 Pro 和 macOS 14.4+；Markdown 围栏源码保持免费。
 - **日志与崩溃报告：** 免费阅读日志、Android Logcat 和崩溃报告的高亮原文；Pro 提供已识别内容的有界概要与结构化详情。
 - **DMG 与扁平 PKG：** 无需挂载镜像或安装软件，即可读取元数据及有界探查得到的应用名称、图标。
@@ -39,7 +39,7 @@ Peeka 是一款原生 macOS 应用，为「访达」带来更适合开发者的�
 | Xcode / Swift Package | 基础概要与独立文本文件的 Source 原文 | 可取得的构建设置声明、依赖详情和 Scheme 参数 |
 | 源码 | 205 个离线词法配置，涵盖编程语言、模板、着色器、构建脚本与配置；SQL、Diff / Patch、Protobuf、GraphQL | — |
 | 文档与配置 | Markdown、JSON / JSONL / NDJSON、XML、YAML、TOML、INI、properties、EditorConfig、plist 及相关 Apple 配置、CSV / TSV、TXT / TEXT 普通原文；dotenv 仅显示键名 | — |
-| 媒体 | macOS 15 及以上可在系统设置启用免费的 MP4 HEVC (hev1) 补充解码 | 播放兼容的本地 MKV、WebM、AVI 等视频 |
+| 媒体 | 常见音频播放。macOS 15 及以上免费补充解码 MP4 | 播放兼容的 WMA、裸 DTS Core 和 MKV、WebM、AVI 等本地视频 |
 | Mermaid | Markdown 中 Mermaid 围栏高亮源码 | 独立 `.mmd` / `.mermaid` 与 Markdown 内图形（macOS 14.4+） |
 | 日志与报告 | `.log` / `.out` / `.trace`、`.crash`、`.ips` 及已识别 JSONL / NDJSON 日志的高亮原文 | 有界概要与结构化详情，含 Android Logcat / Android Studio 版式 |
 | 数据库 | SQLite 概要与表结构（`.sqlite`、`.sqlite3`、`.db`、`.db3`、`.s3db`、`.sdb`） | 只读记录分页与 BLOB 前缀预览 |
@@ -47,7 +47,7 @@ Peeka 是一款原生 macOS 应用，为「访达」带来更适合开发者的�
 
 实际预览取决于文件内容以及 macOS 是否选择 Peeka 扩展。TypeScript 的 `.ts` / `.mts`、dotenv、AAR、TXT / TEXT、IPS 及部分 plist / CSV 存在已知预览器或分发限制。YAML 与 TOML 的结构视图支持有界语法子集。TXT / TEXT 只显示普通原文，不自动识别日志或文档类型。
 
-## 0.2.1 更新内容
+## 0.2.3 更新内容
 
 - Peeka Pro 新增兼容的本地 MKV、WebM、AVI 等视频预览，支持播放、进度、音量和静音。空格窗口会自动播放，访达列预览停在首帧。
 - macOS 15 或更高版本新增免费 MP4 HEVC (hev1) 补充解码。请在系统设置的「媒体扩展」中启用 Peeka HEVC (hev1)。
@@ -85,7 +85,7 @@ Peeka 为常用格式提供免费预览。**Peeka Pro** 是可选的**一次性�
 
 ## AI Agent Skill
 
-公开的 [`peeka` skill](skills/peeka/SKILL.md) 版本为 **0.2.1**，可供 Codex、Claude Code 等兼容的 AI Agent 使用，涵盖 App Store 下载安装、支持格式、免费与 Pro 功能、预览开关和问题排查。
+公开的 [`peeka` skill](skills/peeka/SKILL.md) 版本为 **0.2.3**，可供 Codex、Claude Code 等兼容的 AI Agent 使用，涵盖 App Store 下载安装、支持格式、免费与 Pro 功能、预览开关和问题排查。
 
 Skill 发布到本仓库的默认分支后，可执行以下命令安装：
 

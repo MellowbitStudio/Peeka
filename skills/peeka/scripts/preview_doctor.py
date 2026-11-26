@@ -270,7 +270,7 @@ def match_format(name, catalog):
     if matches:
         matched = dict(max(matches, key=lambda x: (x[0], x[1]))[2], match="suffix")
         if lowercase_name.endswith(tuple(matched.get("ambiguous_suffixes", []))):
-            matched.update(name="TypeScript source or transport stream",
+            matched.update(name=matched.get("ambiguous_name", "TypeScript source or transport stream"),
                            support="needs_content_verification", tier="unknown", switch=None)
         return matched
     return {"id": None, "name": "Unknown format", "support": "unknown", "tier": "unknown",

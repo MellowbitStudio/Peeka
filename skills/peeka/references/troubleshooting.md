@@ -1,6 +1,6 @@
 # Troubleshooting Peeka
 
-Peeka **0.2.1** is available on the Mac App Store. Update older installations through the App Store and match guidance to the installed version and UI.
+This guide follows Peeka **0.2.3**. Check the version offered by the Mac App Store and match guidance to the installed version and UI.
 
 Use the documented product limits to separate configuration problems from unsupported files or macOS routing. Work from the observed symptom; avoid repeating checks already completed.
 
@@ -35,7 +35,7 @@ App Store download failures occur before Peeka's preview extension is available.
 
 ## A video fails to play
 
-Use [media previews](media-preview.md) to check container and codec compatibility, Pro and the relevant format switch, or the separate free HEVC (hev1) system decoder. Verify playback in Finder with the actual file.
+Use [media previews](media-preview.md) to check container and codec compatibility, Pro and the relevant format switch, or the separate free Peeka Video Decoder for compatible MP4 files. Verify playback in Finder with the actual file.
 
 ## Finder uses another provider, or previews ignore a switch
 
@@ -118,4 +118,4 @@ The bundled [Preview Doctor](preview-doctor.md) provides documented local diagno
 
 ## Source
 
-See [features and plans](features-and-plans.md) for the 0.2.1 release scope. Preview results depend on file compatibility and Finder provider selection.
+See [features and plans](features-and-plans.md) for the 0.2.3 release scope. Preview results depend on file compatibility and Finder provider selection.

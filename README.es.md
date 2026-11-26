@@ -10,13 +10,13 @@ Peeka es una app nativa de macOS que añade al Finder vistas previas pensadas pa
 
 Requiere **macOS 14 o posterior**; la representación gráfica de Mermaid requiere **macOS 14.4+** y Pro. Disponible en **inglés, chino simplificado y tradicional, japonés, coreano, alemán, francés y español**.
 
-**Peeka 0.2.1 ya está disponible en el Mac App Store.**
+**Peeka 0.2.3 ha superado la revisión del Mac App Store.**
 
-**Peeka 0.2.0 es la última versión aprobada para TestFlight.** [Unirse a TestFlight](https://testflight.apple.com/join/5jM8yxDB).
+**Peeka 0.2.2 es la última versión aprobada para TestFlight.** [Unirse a TestFlight](https://testflight.apple.com/join/5jM8yxDB).
 
 ## Funciones
 
-Estas funciones están disponibles en 0.2.1. Consulta las [novedades](#novedades-de-021) desde la versión 0.1.9.
+Estas funciones están disponibles en 0.2.3. Consulta las [novedades](#novedades-de-023) desde la versión 0.2.1.
 
 - **Paquetes de aplicaciones:** consulta los iconos, nombres, identificadores, versiones, requisitos del sistema y arquitecturas disponibles en paquetes Android y Apple.
 - **Código fuente:** resaltado de sintaxis, números de línea, selección y copia de texto nativas para lenguajes habituales. Activa o desactiva las vistas previas por lenguaje.
@@ -39,7 +39,7 @@ Estas funciones están disponibles en 0.2.1. Consulta las [novedades](#novedades
 | Xcode / Swift Package | Resúmenes básicos y Source para archivos de texto independientes | Ajustes de compilación declarados, detalles de dependencias y parámetros de Scheme disponibles |
 | Código fuente | 205 perfiles léxicos sin conexión para lenguajes, plantillas, sombreadores, scripts de compilación y configuración; SQL, Diff / Patch, Protobuf, GraphQL | — |
 | Documentos y configuración | Markdown, JSON / JSONL / NDJSON, XML, YAML, TOML, INI, properties, EditorConfig, plist y configuraciones Apple relacionadas, CSV / TSV, TXT / TEXT como texto sin formato; solo nombres de claves en dotenv | — |
-| Contenido multimedia | Decodificación HEVC (hev1) gratuita de MP4 compatibles desde macOS 15, en Ajustes del Sistema | Reproducción de vídeos locales compatibles como MKV, WebM y AVI |
+| Contenido multimedia | Reproducción de formatos de audio comunes. Decodificación adicional de MP4 gratis desde macOS 15 | Reproducción de WMA, DTS Core sin contenedor y vídeos locales compatibles como MKV, WebM y AVI |
 | Mermaid | Código resaltado de bloques Mermaid en Markdown | Archivos `.mmd` / `.mermaid` independientes y diagramas Markdown (macOS 14.4+) |
 | Registros e informes | Texto resaltado de `.log` / `.out` / `.trace`, `.crash`, `.ips` y registros JSONL / NDJSON reconocidos | Resúmenes limitados y detalles estructurados, con diseños Android Logcat / Android Studio |
 | Bases de datos | Resúmenes SQLite y estructuras de tablas (`.sqlite`, `.sqlite3`, `.db`, `.db3`, `.s3db`, `.sdb`) | Páginas de registros de solo lectura e inicio de BLOB |
@@ -47,12 +47,12 @@ Estas funciones están disponibles en 0.2.1. Consulta las [novedades](#novedades
 
 La disponibilidad depende del contenido y de que macOS elija la extensión de Peeka. TypeScript `.ts` / `.mts`, dotenv, AAR, TXT / TEXT, IPS y algunos plist / CSV tienen limitaciones conocidas de proveedor o asignación. Las vistas estructuradas YAML y TOML admiten un subconjunto limitado de su sintaxis. TXT / TEXT se mantiene como texto sin formato, sin detección automática de registros o documentos.
 
-## Novedades de 0.2.1
+## Novedades de 0.2.3
 
-- Peeka Pro reproduce vídeos locales compatibles, como MKV, WebM y AVI, con controles de posición, volumen y silencio. La ventana de Espacio reproduce automáticamente y la vista por columnas se abre en pausa en el primer fotograma.
-- Se añade decodificación HEVC (hev1) gratuita para MP4 compatibles desde macOS 15. Actívala en las extensiones multimedia.
-- Activa o desactiva formatos por grupo. La sección multimedia muestra ejemplos de códecs y la ayuda explica la configuración y la compatibilidad.
-- Los diagramas Mermaid se centran al ajustarlos a la ventana. El resaltado de TypeScript para .ts y .mts sigue siendo gratuito.
+- Reproduce MP3, M4A, WAV, FLAC, Ogg y otros formatos comunes compatibles desde el Finder. Cambia de posición, ajusta el volumen o silencia. Peeka Pro añade WMA y DTS Core sin contenedor compatibles.
+- Peeka Video Decoder añade H.264 (avc3) y FFV1 de 8 bits en 4:2:0 a los MP4 compatibles, además de HEVC (hev1). Activa la extensión multimedia gratuita en macOS 15 o posterior.
+- La reproducción de vídeo da prioridad a la decodificación por hardware cuando está disponible y usa software si hace falta. Se corrigió el salto hacia atrás en algunos vídeos avc3.
+- Mejoras en el diseño de audio, el cambio entre archivos, las etiquetas de accesibilidad localizadas y la actualización del acceso a Pro.
 
 [Notas de la versión del Mac App Store](https://mellowbit.studio/es/peeka/release-notes/)
 
@@ -85,7 +85,7 @@ Los límites de recursos y compatibilidad se aplican tanto a las vistas gratuita
 
 ## Skill para agentes de IA
 
-El [skill público `peeka` (inglés)](skills/peeka/SKILL.md), versión **0.2.1**, ayuda a Codex, Claude Code y otros agentes compatibles a instalar la app, explicar formatos y funciones gratuitas/Pro, controlar vistas previas y resolver problemas.
+El [skill público `peeka` (inglés)](skills/peeka/SKILL.md), versión **0.2.3**, ayuda a Codex, Claude Code y otros agentes compatibles a instalar la app, explicar formatos y funciones gratuitas/Pro, controlar vistas previas y resolver problemas.
 
 Cuando se publique en la rama predeterminada del repositorio, instálalo con:
 

@@ -1,6 +1,6 @@
 # Installation and preview controls
 
-Peeka **0.2.1** is available on the Mac App Store. Update older installations through the App Store and match guidance to the installed version and UI.
+This guide follows Peeka **0.2.3**. Check the version offered by the Mac App Store and match guidance to the installed version and UI.
 
 ## Install from the Mac App Store
 
@@ -33,7 +33,7 @@ open -R '/absolute/path/to/file.json'
 
 Replace the sample path with the actual path and quote it correctly. Revealing the file only selects it in Finder; press Space afterward. Opening Peeka or double-clicking the file is a different action from invoking Finder Quick Look.
 
-For compatible local videos and the separately enabled HEVC (hev1) decoder, see [media previews](media-preview.md).
+For compatible audio and video files and the separately enabled MP4 decoder, see [media previews](media-preview.md).
 
 ## Enable or disable one format
 
