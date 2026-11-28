@@ -1,10 +1,10 @@
 # Peeka
 
-**Ultimate Quick Look App**
+**더 많은 파일 형식을 훑어보기로.**
 
 [English](README.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [日本語](README.ja.md) · 한국어 · [Deutsch](README.de.md) · [Français](README.fr.md) · [Español](README.es.md)
 
-Peeka는 Finder에 개발자를 위한 파일 미리보기를 더하는 네이티브 macOS 앱입니다. 지원 파일을 선택하고 **스페이스 바**를 누르면 앱 패키지, 구문 강조된 소스 코드, 구조화된 데이터, SQLite 스키마, 압축 파일 목록을 살펴볼 수 있습니다.
+아카이브, 데이터베이스, 앱 패키지 등을 Finder에서 바로 미리 보세요. 지원되는 파일을 선택하고 스페이스 바를 누르세요.
 
 [App Store에서 다운로드](https://apps.apple.com/app/peeka-ultimate-quicklook-app/id6813012289) · [웹사이트](https://mellowbit.studio/peeka) · [문제 신고](https://github.com/MellowbitStudio/Peeka/issues) · [개인정보 처리방침](https://mellowbit.studio/peeka/privacy/)
 

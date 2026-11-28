@@ -1,5 +1,7 @@
 # Peeka agent skill
 
+Peeka extends Finder’s Quick Look to more file types. Select a supported file and press Space to preview archives, databases, app packages, and more.
+
 This folder publishes the **`peeka`** agent skill, version **0.2.3**, for installing, configuring, and troubleshooting Peeka on macOS. **Peeka app 0.2.3 has passed Mac App Store review.**
 
 The [feature matrix](peeka/references/features-and-plans.md) covers Free and Pro capabilities, including free and Pro audio playback, Pro video playback, and free supplemental MP4 decoding on macOS 15 or later. Peeka 0.2.2 is the latest version approved for TestFlight. See the [TestFlight 0.2.2 reference](peeka/references/testflight-0.2.2.md) for the invitation.

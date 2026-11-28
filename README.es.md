@@ -1,10 +1,10 @@
 # Peeka
 
-**Ultimate Quick Look App**
+**Vista Rápida para más tipos de archivos.**
 
 [English](README.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Deutsch](README.de.md) · [Français](README.fr.md) · Español
 
-Peeka es una app nativa de macOS que añade al Finder vistas previas pensadas para desarrolladores. Selecciona un archivo compatible y pulsa la **barra espaciadora** para explorar paquetes de aplicaciones, leer código con resaltado de sintaxis, examinar datos estructurados, consultar esquemas SQLite y ver el contenido de archivos comprimidos.
+Previsualiza archivos comprimidos, bases de datos, paquetes de apps y más sin salir del Finder. Selecciona un archivo compatible y pulsa la barra espaciadora.
 
 [Descargar en el App Store](https://apps.apple.com/app/peeka-ultimate-quicklook-app/id6813012289) · [Sitio web](https://mellowbit.studio/peeka) · [Informar de un problema](https://github.com/MellowbitStudio/Peeka/issues) · [Privacidad](https://mellowbit.studio/peeka/privacy/)
 

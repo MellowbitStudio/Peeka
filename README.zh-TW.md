@@ -1,10 +1,10 @@
 # Peeka
 
-**Ultimate Quick Look App**
+**快速查看更多檔案類型。**
 
 [English](README.md) · [简体中文](README.zh-CN.md) · 繁體中文 · [日本語](README.ja.md) · [한국어](README.ko.md) · [Deutsch](README.de.md) · [Français](README.fr.md) · [Español](README.es.md)
 
-Peeka 是原生 macOS App，為 Finder 帶來適合開發者的檔案預覽。選取支援的檔案並按下**空白鍵**，即可查看應用程式套件、閱讀高亮原始碼、瀏覽結構化資料、檢查 SQLite 結構與封存檔目錄。
+在 Finder 中直接預覽壓縮檔、資料庫、App 套件等檔案。選取支援的檔案，再按下空白鍵。
 
 [從 App Store 下載](https://apps.apple.com/app/peeka-ultimate-quicklook-app/id6813012289) · [官網](https://mellowbit.studio/peeka) · [回報問題](https://github.com/MellowbitStudio/Peeka/issues) · [隱私權政策](https://mellowbit.studio/peeka/privacy/)
 

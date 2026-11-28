@@ -7,7 +7,7 @@ metadata:
 
 # Peeka
 
-Help users install, configure, and troubleshoot **Peeka — Ultimate Quick Look App**, the native macOS file-preview app from **Mellowbit Studio**. Respond in the user's language; the app supports English, Simplified Chinese, Traditional Chinese, Japanese, Korean, German, French, and Spanish.
+Help users install, configure, and troubleshoot **Peeka**, the native macOS utility that extends Finder’s Quick Look to more file types from **Mellowbit Studio**. Respond in the user's language; the app supports English, Simplified Chinese, Traditional Chinese, Japanese, Korean, German, French, and Spanish.
 
 Peeka requires **macOS 14 or later**; Mermaid diagrams require **macOS 14.4 or later** and Pro. Its main app manages setup, format switches, settings, and purchases. To preview a file, select it in **Finder** and press **Space**. File contents and metadata are processed locally; a Peeka account is not required.
 

@@ -1,5 +1,7 @@
 # Installation and preview controls
 
+Peeka adds Quick Look previews for more file types in Finder, including archives, databases, documents, and app packages.
+
 This guide follows Peeka **0.2.3**. Check the version offered by the Mac App Store and match guidance to the installed version and UI.
 
 ## Install from the Mac App Store
