@@ -10,7 +10,7 @@ Peeka es una app nativa de macOS que añade al Finder vistas previas pensadas pa
 
 Requiere **macOS 14 o posterior**; la representación gráfica de Mermaid requiere **macOS 14.4+** y Pro. Disponible en **inglés, chino simplificado y tradicional, japonés, coreano, alemán, francés y español**.
 
-**Peeka 0.2.3 ha superado la revisión del Mac App Store.**
+**Peeka 0.2.3 ya está disponible en el Mac App Store.**
 
 **Peeka 0.2.2 es la última versión aprobada para TestFlight.** [Unirse a TestFlight](https://testflight.apple.com/join/5jM8yxDB).
 

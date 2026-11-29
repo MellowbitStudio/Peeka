@@ -10,7 +10,7 @@ Peeka ist eine native macOS-App für entwicklerfreundliche Dateivorschauen im Fi
 
 Erfordert **macOS 14 oder neuer**; die Darstellung von Mermaid-Diagrammen erfordert **macOS 14.4+** und Pro. Verfügbar auf **Englisch, vereinfachtem und traditionellem Chinesisch, Japanisch, Koreanisch, Deutsch, Französisch und Spanisch**.
 
-**Peeka 0.2.3 hat die Prüfung für den Mac App Store bestanden.**
+**Peeka 0.2.3 ist jetzt im Mac App Store verfügbar.**
 
 **Peeka 0.2.2 ist die zuletzt für TestFlight freigegebene Version.** [An TestFlight teilnehmen](https://testflight.apple.com/join/5jM8yxDB).
 

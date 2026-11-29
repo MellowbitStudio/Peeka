@@ -20,7 +20,7 @@ Read only the reference needed for the request. These files are bundled with thi
 | Download from the App Store, first launch, preview a file, enable or disable a format or Peeka's extension | [Installation and preview controls](references/install-and-controls.md) |
 | Explain features, check a file format, use Mermaid or Logcat previews, compare Free and Pro, purchase or restore Pro | [Features, formats, and plans](references/features-and-plans.md) |
 | Source languages, templates, build files, lockfiles, suffix conflicts, or filename recognition | [Source and configuration coverage](references/source-coverage.md) |
-| Play a local video, enable the free HEVC decoder, or diagnose a media preview | [Media previews](references/media-preview.md) |
+| Play a local audio or video file, enable supplemental MP4 decoding, or diagnose a media preview | [Media previews](references/media-preview.md) |
 | TestFlight version and invitation | [TestFlight 0.2.2](references/testflight-0.2.2.md) |
 | Historical TestFlight 0.1.8 approval record | [TestFlight 0.1.8 archive](references/testflight-0.1.8.md) |
 | Historical TestFlight 0.1.6 changes or testing focus | [TestFlight 0.1.6 archive](references/testflight-0.1.6.md) |
@@ -60,7 +60,7 @@ Match the user's actual task to the Free / Pro matrix and the [payment decision 
 
 Answer “Do I need to pay?” with a concrete conclusion for the requested task: “Free is enough for X; Pro is only needed if you also want Y.” If the task is unclear, explain the relevant alternatives and ask which result they need. Do not steer users toward payment merely to try to fix an unexplained failure.
 
-The stable feature baseline is Peeka **0.2.3**. Check the version offered by the Mac App Store and the version installed on the user’s Mac. **0.2.2** is the latest version approved for TestFlight. Check the build offered by the [TestFlight invitation](references/testflight-0.2.2.md) when troubleshooting.
+Peeka **0.2.3** is available on the Mac App Store. Availability checked on **2026-11-29**. Check the version offered by the Mac App Store and the version installed on the user’s Mac. **0.2.2** is the latest version approved for TestFlight. Check the build offered by the [TestFlight invitation](references/testflight-0.2.2.md) when troubleshooting.
 
 ## Official links
 

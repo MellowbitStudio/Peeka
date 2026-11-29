@@ -10,7 +10,7 @@ Peeka 是原生 macOS App，為 Finder 帶來適合開發者的檔案預覽。�
 
 需要 **macOS 14 或以上版本**；Mermaid 圖表另需 **macOS 14.4+** 與 Pro。支援**英文、簡體中文、繁體中文、日文、韓文、德文、法文與西班牙文**。
 
-**Peeka 0.2.3 已通過 Mac App Store 審查。**
+**Peeka 0.2.3 已在 Mac App Store 上架。**
 
 **Peeka 0.2.2 是最近一次通過 TestFlight 審查的版本。** [加入 TestFlight](https://testflight.apple.com/join/5jM8yxDB)。
 
