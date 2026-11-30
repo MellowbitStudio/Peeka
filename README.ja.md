@@ -10,7 +10,7 @@ Finder を離れずに、アーカイブ、データベース、アプリパッ�
 
 **macOS 14 以降**が必要です。Mermaid の図の描画には **macOS 14.4 以降**と Pro が必要です。**英語、簡体字中国語、繁体字中国語、日本語、韓国語、ドイツ語、フランス語、スペイン語**に対応しています。
 
-**Peeka 0.2.3 は Mac App Store の審査を通過しました。**
+**Peeka 0.2.3 を Mac App Store で公開しました。**
 
 **Peeka 0.2.2 は TestFlight の審査を通過した最新バージョンです。** [TestFlight に参加](https://testflight.apple.com/join/5jM8yxDB)。
 

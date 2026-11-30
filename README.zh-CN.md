@@ -10,7 +10,7 @@
 
 需要 **macOS 14 或更高版本**；Mermaid 图形另需 **macOS 14.4+** 和 Pro。支持**英语、简体中文、繁体中文、日语、韩语、德语、法语和西班牙语**。
 
-**Peeka 0.2.3 已通过 Mac App Store 审核。**
+**Peeka 0.2.3 已在 Mac App Store 上架。**
 
 **Peeka 0.2.2 是最近一次通过 TestFlight 审核的版本。** [加入 TestFlight](https://testflight.apple.com/join/5jM8yxDB)。
 

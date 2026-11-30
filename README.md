@@ -10,7 +10,7 @@ Preview archives, databases, app packages, and more without leaving Finder. Sele
 
 Requires **macOS 14 or later**; Mermaid diagrams require **macOS 14.4+** and Pro. Available in **English, Simplified Chinese, Traditional Chinese, Japanese, Korean, German, French, and Spanish**.
 
-**Peeka 0.2.3 has passed Mac App Store review.**
+**Peeka 0.2.3 is now available on the Mac App Store.**
 
 **Peeka 0.2.2 is the latest version approved for TestFlight.** [Join TestFlight](https://testflight.apple.com/join/5jM8yxDB).
 

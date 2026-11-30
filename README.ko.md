@@ -10,7 +10,7 @@
 
 **macOS 14 이상**이 필요합니다. Mermaid 다이어그램 렌더링에는 **macOS 14.4 이상**과 Pro가 필요합니다. **영어, 중국어 간체·번체, 일본어, 한국어, 독일어, 프랑스어, 스페인어**를 지원합니다.
 
-**Peeka 0.2.3이 Mac App Store 심사를 통과했습니다.**
+**Peeka 0.2.3이 Mac App Store에 출시되었습니다.**
 
 **Peeka 0.2.2는 TestFlight 심사를 통과한 최신 버전입니다.** [TestFlight 참여](https://testflight.apple.com/join/5jM8yxDB).
 
